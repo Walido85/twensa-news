@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-01T05:01:16.761740+00:00",
+  "updated_at": "2026-12-01T06:01:21.116553+00:00",
   "items": [
+    {
+      "hash": "58b0e2abf6f68b3a",
+      "lang": "fr",
+      "category": "world",
+      "title": "Ottawa victime d'une cyberattaque orchestrée avec le soutien de l'intelligence artificielle",
+      "content_html": "<p>Dans ce cadre, une « faille de cybersécurité portant atteinte » à un site fédéral de gestion des licences d'exportations militaires a été découverte, a précisé l'administration.</p><p>« Au cours des dernières semaines, le gouvernement du Canada a détecté une activité non autorisée au sein de ses réseaux qui semble provenir d'entités malveillantes à l'origine de menaces informatiques utilisant des outils assistés par l'intelligence artificielle » (IA), mentionne un communiqué émanant du responsable fédéral en charge de la cybersécurité.</p><p>Aucune précision concernant l'identité des auteurs de ces actes n'a été communiquée pour le moment.</p><p>« Afin de se prémunir contre ces offensives, l'exécutif canadien peut momentanément désactiver certaines pages web ainsi que des services ouverts au public durant le déploiement des correctifs de sécurité », est-il précisé.</p><p>Le dirigeant principal de l'information du gouvernement affirme « enquêter activement sur la situation » sans pour autant divulguer de précisions quant aux portails fédéraux touchés.</p><p>Cependant, par le biais d'une déclaration partagée sur son compte X, la ministre des Affaires étrangères, Anita Anand, a signalé que dans ce contexte précis, une « faille de cybersécurité » affectant le site de contrôle des licences d'exportation d'armes placé sous la tutelle de son département avait été identifiée.</p><p>« Les fonctionnalités de cette plateforme ont été momentanément suspendues le temps de mettre en place les dispositifs de protection, et des vérifications ont été menées pour assurer la remise en service sécurisée de l'infrastructure », a poursuivi la ministre, en précisant que l'accès avait été « totalement rétabli » dès samedi.</p><p>« Je mesure toute la gravité de cet incident numérique et je comprends parfaitement l'angoisse que cela peut générer auprès des personnes concernées », a-t-elle également déclaré.</p><h2>« Moins de temps pour réagir »</h2><p>Cette prise de parole des autorités canadiennes survient alors que les risques informatiques ne cessent de croître à l'échelle internationale.</p><p>À titre d'exemple, la Commission européenne a fait savoir à la mi-novembre avoir subie fin octobre une cyberattaque s'appuyant sur l'intelligence artificielle. De son côté, le ministère britannique du Travail et des Retraites a fait part la semaine passée d'une incursion malveillante l'ayant contraint à suspendre plusieurs de ses prestations en ligne.</p><p>Par ailleurs, une dizaine de nations européennes ont été touchées au début du mois de novembre par des attaques informatiques ciblant les systèmes de réfrigération de la grande distribution. Les enseignes de supermarchés concernées ont dû se résoudre à jeter d'importants volumes de denrées alimentaires.</p><figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/67a6a81e-ed4a-11f1-a43c-7f8fe5b7a3f8/w:980/835269808f613f0b1cd637de93fcec8bb74aff89.jpg\" alt=\"\"De plus en plus d'entités à l'origine de cybermenaces utilisent des outils automatisés et assistés par l'IA pour mener des activités malveillantes\", souligne le responsable fédéral canadien en charge de la cybersécurité\" /></figure><p>L'Hexagone a quant à lui attribué à un groupe de cyberguerre affilié au régime iranien le piratage de centaines de réfrigérateurs connectés au sein de surfaces commerciales en octobre, des accusations fermement rejetées par Téhéran.</p><p>« De plus en plus d'acteurs malveillants ont recours à des solutions automatisées et pilotées par l'IA pour mener à bien leurs actions nuisibles », met en garde le responsable fédéral canadien de la cybersécurité en s'appuyant sur un rapport officiel.</p><p>« Ces technologies permettent d'enchaîner, d'automatiser et de répéter de multiples phases d'une offensive sur un large éventail de cibles ». Bien que « bon nombre de méthodes et de failles sous-jacentes soient bien répertoriées, l'IA aide les assaillants à les identifier et à les exploiter beaucoup plus rapidement, réduisant ainsi la marge de manœuvre des organisations pour riposter », ajoute-t-il.</p><p>De surcroît, « l'évolution permanente » des équipements mobilisés lors de ces offensives, à l'instar du dispositif chinois dopé à l'intelligence artificielle baptisé Artex, « démontre à quel point l'IA est susceptible de abaisser le niveau de compétences techniques nécessaire pour commettre des actes malveillants », estime le Centre canadien pour la cybersécurité.</p>",
+      "featured_image": "https://s.france24.com/media/display/67eec59a-ed4a-11f1-adc4-7f8fe5b7a3f8/w:1280/p:16x9/ba6797abf7a137fdb2aac25b2bace6407443e2b0.jpg",
+      "inline_images": [
+        "https://s.france24.com/media/display/67a6a81e-ed4a-11f1-a43c-7f8fe5b7a3f8/w:980/835269808f613f0b1cd637de93fcec8bb74aff89.jpg"
+      ],
+      "seo_title": "Canada : cyberattaque assistée par IA contre le gouvernement",
+      "seo_description": "Le gouvernement canadien visé par une cyberattaque orchestrée grâce à l'intelligence artificielle. Des failles détectées sur des sites fédéraux.",
+      "scraped_at": "2026-12-01T06:01:16.813820+00:00"
+    },
     {
       "hash": "aee36dddf2883f39",
       "lang": "fr",
@@ -723,18 +737,6 @@
       "seo_title": "انطلاق تهيئة قاعة القسطرة بالمستشفى الجهوي بباجة",
       "seo_description": "والي باجة يعطي إشارة انطلاق أشغال تهيئة قاعة القسطرة بالمستشفى الجهوي بكلفة تقارب 2.5 مليون دينار وبمدة إنجاز تصل إلى 100 يوم.",
       "scraped_at": "2026-11-30T10:18:32.257215+00:00"
-    },
-    {
-      "hash": "768c53d249eb3727",
-      "lang": "ar",
-      "category": "economy",
-      "title": "\"كوناكت\": ملتقى بالحمامات لتشخيص مشاغل التعليم الخاص ورسم خارطة عمل",
-      "content_html": "<p>يقيم المجمع المهني للتعليم الخاص المنضوي تحت كنفدرالية المؤسسات المواطنة التونسية (كوناكت)، ملتقى تحت شعار \"الإقلاع النضالي والتضامن المهني\"، وذلك بتاريخ 12 ديسمبر 2026 بمدينة الحمامات.</p><p>ويسعى هذا الملتقى، الموجه لأصحاب وصاحبات المؤسسات التعليمية الخاصة المنخرطين بالمجمع، إلى تشخيص واقع القطاع ورصد أبرز التحديات الإدارية والبيداغوجية والجبائية، فضلاً عن تحديد المطالب المهنية المشتركة ووضع خارطة طريق تهدف إلى تعزيز العمل الجماعي وضمان استمرارية المؤسسات التربوية الخاصة.</p><p>ويتضمن جدول أعمال الملتقى تقديم مداخلة تناقش أحكام قانون المالية لسنة 2027 وآليات التصرف المالي، حيث سيتم تسليط الضوء على أبرز المستجدات الجبائية والمالية وانعكاساتها على مؤسسات التعليم الخاص، إلى جانب تقديم توجيهات عملية تتعلق بالتصرف المالي والمحاسبي.</p><p>كما تستعرض جلسات اللقاء سبل تبسيط الإجراءات ومراجعة النصوص المنظمة للقطاع، إضافة إلى تحديد تطلعات المهنيين من الوزارات والهياكل الإدارية والمالية المعنية، ودراسة آليات تفعيل الشراكة بين القطاعين العام والخاص.</p><p>ومن المنتظر أن تُختتم الفعاليات بمناقشة مسودة ميثاق شرف للمجمع المهني للتعليم الخاص، وضبط رزنامة الاجتماعات المقبلة، إلى جانب المصادقة على التوصيات النهائية وخارطة الطريق.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1796027617.webp",
-      "inline_images": [],
-      "seo_title": "كوناكت ينظم ملتقى لتشخيص مشاكل التعليم الخاص بالحمامات",
-      "seo_description": "ينظم المجمع المهني للتعليم الخاص التابع لـ كوناكت ملتقى بالحمامات لتشخيص مشاكل القطاع وبحث إجراءات قانون المالية 2027 وصياغة خارطة عمل.",
-      "scraped_at": "2026-11-30T10:18:56.501333+00:00"
     }
   ]
 }
