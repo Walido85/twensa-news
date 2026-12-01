@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-01T02:01:13.203075+00:00",
+  "updated_at": "2026-12-01T03:01:34.614456+00:00",
   "items": [
+    {
+      "hash": "741d8a16c3be8f54",
+      "lang": "fr",
+      "category": "world",
+      "title": "Ukraine : Volodymyr Zelensky s'entretient avec le commandant suprême de l'Otan",
+      "content_html": "<h2>Volodymyr Zelensky s'entretient avec le chef militaire suprême de l'Otan en Europe</h2>\n<p>Le chef de l'État ukrainien, Volodymyr Zelensky, a fait savoir ce lundi qu'il avait examiné des propositions concrètes relatives aux garanties sécuritaires ainsi qu'aux démarches pour achever le conflit en Ukraine, lors d'un entretien avec le commandant suprême des forces alliées sur le continent, le général américain Alexus Grynkewich.</p>\n<p>Qualifiant cet échange de « substantiel », Volodymyr Zelensky a précisé que de hauts dignitaires de l'Union européenne avaient également pris part à cette réunion organisée dans la capitale ukrainienne.</p>\n<p>« Pour la toute première fois, nous avons mené une discussion avec le commandant suprême des forces alliées en Europe, abordant des options tangibles pour nos garanties de sécurité, avec un contenu précis avalisé aussi bien par Washington que par Bruxelles », a souligné le chef de l'exécutif ukrainien au cours de son intervention quotidienne.</p>\n<p>Par ailleurs, Davyd Arakhamia, membre influent de la délégation ukrainienne chargée des pourparlers, a affirmé que les pourparlers croisés entre responsables militaires et parlementaires s'étaient révélés « hautement productifs ».</p>\n<p>Durant ces dernières semaines, Volodymyr Zelensky avait exprimé des doutes quant à une vision partagée entre Kiev et les États-Unis concernant des garanties de sécurité comparables à celles de l'article 5 du Traité de l'Otan — lequel impose à l'Alliance atlantique de porter assistance à tout État membre agressé par une nation tierce. D'après Davyd Arakhamia, ces pourparlers ont permis de dissiper le flou sur ce sujet.</p>\n<p>Pour finir, le dirigeant ukrainien a rappelé ce lundi disposer de renseignements attestant que Moscou planifie de nouveaux raids visant des ponts ainsi que divers éléments de l'infrastructure logistique du pays.</p>\n<p>Bienvenue sur notre direct consacré à la guerre en Ukraine.</p>",
+      "featured_image": "https://s.france24.com/media/display/05e35da6-ed32-11f1-8f61-2196f73d5710/w:1280/p:16x9/AP26325402031382.jpg",
+      "inline_images": [],
+      "seo_title": "Ukraine : Zelensky discute de sécurité avec l'Otan",
+      "seo_description": "Volodymyr Zelensky a rencontré le commandant suprême de l'Otan en Europe pour discuter de garanties de sécurité concrètes pour l'Ukraine.",
+      "scraped_at": "2026-12-01T03:01:31.160144+00:00"
+    },
     {
       "hash": "cbbd0628b5614966",
       "lang": "fr",
@@ -721,18 +733,6 @@
       "seo_title": "دراسة: الإعلام التونسي يقصر في تغطية سبل الوقاية من العنف",
       "seo_description": "كشفت دراسة وطنية أن 60.8% من المواد الإعلامية التونسية تغفل سبل الوقاية من العنف ضد النساء، مع هيمنة الإثارة على التحليل العميق.",
       "scraped_at": "2026-11-30T10:02:31.924000+00:00"
-    },
-    {
-      "hash": "cef4f72dcdf69df4",
-      "lang": "ar",
-      "category": "economy",
-      "title": "ولاية نابل: تسجيل 35 مخالفة اقتصادية خلال حملات تفقدية نهاية الأسبوع",
-      "content_html": "<p>أعلنت الإدارة الجهوية للتجارة في نابل أن وحدات المراقبة الاقتصادية قد قامت، على مدار عطلة نهاية الأسبوع، بسلسلة من زيارات التفقد التي نتج عنها ضبط وتحرير 35 مخالفة اقتصادية، شملت تجاوزات مرتبطة بأعمال الاحتكار، والترفيع غير القانوني في الأسعار، فضلا عن خرق التراتيب المعمول بها بخصوص المواد المدعمة، لاسيما في قطاعات الخضر، الغلال، الأسماك، اللحوم بنوعيها، والمخابز.</p><p>وقد امتدت الأنشطة الرقابية التي نفذتها الفرق المعنية لتشمل الأسواق، الفضاءات العامة، والمحال التجارية في كل من مناطق بني خلاد، قربة، بوعرقوب، نابل، والحمامات.</p><p>وفي سياق متصل، تمكن فريق رقابي أثناء أداء مهامه بمدينة قربة من حجز كمية تقدر بـ 85 قنطاراً من الدقيق المدعم (الفرينة)، وذلك بسبب غياب شروط ومقومات الإنتاج وقت المعاينة، إلى جانب استغلال وتوجيه هذه المادة الأساسية لصناعة الخبز الرفيع عوضاً عن الخبز المدعم المخصص للمواطنين. وقد تم بالتوازي مع ذلك تحرير محضر بحث اقتصادي مع توجيه استدعاء للمعني بالأمر لاستكمال مسار الإجراءات القانونية والتتبعات اللازمة.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1796029849.webp",
-      "inline_images": [],
-      "seo_title": "نابل: 35 مخالفة اقتصادية وحجز فرينة مدعمة نهاية الأسبوع",
-      "seo_description": "سجلت فرق المراقبة الاقتصادية بنابل 35 مخالفة تجارية وحجزت كميات من الفرينة المدعمة خلال حملات رقابية شملت عدة مناطق نهاية الأسبوع.",
-      "scraped_at": "2026-11-30T10:03:26.956509+00:00"
     }
   ]
 }
