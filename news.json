@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-02T03:01:35.095314+00:00",
+  "updated_at": "2026-12-02T04:01:31.815775+00:00",
   "items": [
+    {
+      "hash": "1f17d93e0e33c180",
+      "lang": "fr",
+      "category": "world",
+      "title": "Audition de Jensen Huang au Congrès : le PDG de Nvidia qualifié de « très naïf » et peu transparent",
+      "content_html": "<p>Au terme d'une audition marathon à huis clos devant le Congrès américain, des parlementaires ont reproché mardi 1er décembre à Jensen Huang son ingénuité face au Parti communiste chinois. Lors de cette audition, le patron du géant technologique Nvidia a tenté d'assurer qu'aucune information sensible n'avait été transmise à sa maîtresse, une femme d'affaires soupçonnée de mener des activités d'espionnage pour le compte de Pékin.</p><p>« Il existe un aveuglement manifestement délibéré, à la lumière de l'ensemble des dépositions recueillies aujourd'hui », a déclaré aux journalistes Brian Mast, président de la commission des Affaires étrangères de la Chambre des représentants, après un interrogatoire de près de douze heures portant en particulier sur l'accès de la Chine aux composants d'intelligence artificielle (IA) produits par Nvidia.</p><p>John Moolenaar, qui préside la commission spéciale consacrée à la Chine, a renchéri en affirmant que Jensen Huang « s'est montré, selon moi, extrêmement naïf vis-à-vis du Parti communiste chinois », déplorant qu'il n'ait pas fait preuve d'une « plus grande transparence ».</p><p>Le dirigeant de Nvidia a quitté le Capitole aux alentours de 20 h 45 heure locale (1 h 45 GMT) sans faire de déclaration à la presse. Néanmoins, dans ses remarques liminaires, il a cherché à minimiser la portée de sa relation avec Alice Huang — ancienne responsable de Megaspeed International, une société de centres de données établie à Singapour — tout en réaffirmant le strict respect par Nvidia des régulations américaines sur l'exportation.</p><h2>Jensen Huang plaide sa cause</h2><p>Le chef d'entreprise sexagénaire aux cheveux argentés a soutenu n'avoir jamais divulgué à sa maîtresse le moindre renseignement « confidentiel ou sensible » concernant sa compagnie « ni quoi que ce soit d'autre ». « Je n'ai jamais soupçonné qu'elle puisse être en lien avec les services secrets chinois ou exercer des activités d'espionnage », a-t-il affirmé, soulignant qu'aucun avertissement ne lui avait été transmis par les autorités gouvernementales, bien que celles-ci disposent d'éléments compromettants sur Alice Huang.</p><p>En outre, le milliardaire a insisté mardi sur le fait que le fabricant américain de semi-conducteurs n'avait à aucun moment vendu de composants sous embargo à des clients entretenant des liens avérés avec la Chine. Dans la foulée, Donald Trump a qualifié cette intervention initiale de « particulièrement sincère ».</p><p>De son côté, Nvidia s'est engagée mardi à « poursuivre une coopération pleine et entière avec la nouvelle législature du Congrès », selon un communiqué diffusé après la séance.</p><p>Les démocrates, appelés à prendre la direction des deux chambres du Congrès dès le mois de janvier, projettent d'intensifier les investigations autour de cette affaire. Ce scandale avait initialement contraint Jensen Huang à quitter son poste mi-novembre, avant qu'il ne soit réintégré par le conseil d'administration de l'entreprise onze jours plus tard.</p><p>Avant le début de l'audition, Brian Mast avait prévenu qu'il entendait procéder à une « évaluation des dommages » infligés à la sécurité nationale des États-Unis en raison des liaisons entre Jensen Huang et Alice Huang. « Quelles démarches ont été entreprises par Nvidia et Jensen pour contourner les restrictions d'exportation ? », entendait-il demander au dirigeant. À ce sujet, trois projets de loi bipartisans sont actuellement en discussion afin d'accroître les pouvoirs de contrôle du Congrès sur l'exportation des technologies de pointe.</p><h2>Donald Trump aurait sollicité un financement pour sa salle de bal</h2><p>Loin de chercher l'apaisement, Jensen Huang a une nouvelle fois plaidé mardi pour l'assouplissement des limites imposées à l'exportation des processeurs américains les plus avancés. Limiter les débouchés commerciaux du secteur technologique américain à l'international ne fait que laisser le champ libre aux groupes chinois et accroître l'emprise mondiale de Pékin, a-t-il argumenté.</p><p>Par ailleurs, l'opposition démocrate examine attentivement les relations entretenues entre le patron de Nvidia et l'administration Trump, que certains accusent d'avoir favorisé le groupe en relâchant la surveillance ou en accordant des dérogations pour certaines livraisons vers le marché chinois.</p><p>Gregory Meeks, chef de file des démocrates au sein de la commission des Affaires étrangères, a évoqué sur les antennes de CNBC d'éventuels conflits d'intérêts, plusieurs membres de l'exécutif ou leurs proches — ainsi que Donald Trump par l'intermédiaire de son trust — détenant des intérêts financiers liés à Nvidia. Gregory Meeks a également rapporté que Jensen Huang avait révélé durant l'audition avoir été sollicité par Donald Trump pour une contribution de 25 millions de dollars destinée au financement de la salle de bal en construction à la Maison Blanche.</p>",
+      "featured_image": "https://s.france24.com/media/display/b01e1aa2-ee01-11f1-abf6-1991d4929b54/w:1280/p:16x9/AP26335490668594.jpg",
+      "inline_images": [],
+      "seo_title": "Audition de Jensen Huang : le patron de Nvidia face au Congrès",
+      "seo_description": "Accusé de naïveté envers la Chine après une audition marathon au Congrès, le patron de Nvidia, Jensen Huang, défend sa gestion et rejette l'espionnage.",
+      "scraped_at": "2026-12-02T04:01:25.182725+00:00"
+    },
     {
       "hash": "403577e7befe523d",
       "lang": "fr",
@@ -748,18 +760,6 @@
       "seo_title": "ذهيبة: استعدادات مبكرة لإنجاح موسم الزراعات الكبرى والقمح",
       "seo_description": "استعدادات مبكرة في ذهيبة لإنجاح موسم الزراعات الكبرى 2026-2027، مع التركيز على توسيع المساحات المروية ودعم الفلاحين لتعزيز إنتاج القمح الصلب والأمن الغذائي.",
       "scraped_at": "2026-12-01T13:01:53.832830+00:00"
-    },
-    {
-      "hash": "80c8187f241b7620",
-      "lang": "ar",
-      "category": "world",
-      "title": "ملك الدنمارك فريدريك يتجه إلى تونس لافتتاح سفارة بلاده رسمياً",
-      "content_html": "<p>يتوجه عاهل الدنمارك، الملك فريدريك، في زيارة رسمية إلى تونس اعتباراً من التاسع من شهر ديسمبر الحالي، حيث سيتولى تدشين الافتتاح الرسمي لسفارة بلاده التي انطلقت في ممارسة مهامها الفعلية منذ منتصف عام 2025.</p><p>ووفقاً لما ورد في بيان رسمي صادر عن البلاط الملكي، سيلتحق بالملك خلال هذه الزيارة التي تمتد على مدار يومين، وزير الخارجية الدنماركي لارس لوكه راسموسن.</p><p>كما يشمل جدول أعمال الزيارة لقاءات واطلاعاً على نشاط عدد من المؤسسات والشركات الدنماركية المستثمرة في تونس.</p><p>وتأتي هذه الخطوة بعد أن كانت الدنمارك قد كشفت، في أواخر صيف 2024، عن رؤيتها لافتتاح تمثيلية دبلوماسية في تونس، ضمن استراتيجية شاملة حملت عنوان «قرن إفريقيا»، ترمي إلى توطيد علاقاتها وتوسيع حضورها في القارة الإفريقية.</p><p>وتضمنت تلك الخطة الدبلوماسية أيضاً إنشاء سفارة جديدة في السنغال، إلى جانب ترفيع مستوى مكتب إدارة المشاريع المتواجد في رواندا ليصبح سفارة كاملة الصلاحيات.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1796129082.webp",
-      "inline_images": [],
-      "seo_title": "ملك الدنمارك يزور تونس لافتتاح سفارة بلاده رسمياً",
-      "seo_description": "يؤدي ملك الدنمارك فريدريك زيارة رسمية إلى تونس لافتتاح السفارة الدنماركية رسمياً برفقة وزير الخارجية، ضمن استراتيجية تعزيز العلاقات الإفريقية.",
-      "scraped_at": "2026-12-01T13:02:37.661803+00:00"
     }
   ]
 }
