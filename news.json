@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-03T02:01:17.452803+00:00",
+  "updated_at": "2026-12-03T03:01:33.567069+00:00",
   "items": [
+    {
+      "hash": "4cf62e8ec3c79e16",
+      "lang": "fr",
+      "category": "world",
+      "title": "Haïti : les autorités déploient une nouvelle opération à Carrefour face aux gangs",
+      "content_html": "<p>Les autorités d'Haïti ont fait savoir, mercredi 2 décembre, que leurs troupes avaient été déployées aux côtés de militaires salvadoriens dans une commune contrôlée par des gangs aux abords de Port-au-Prince, au moment même où l'un des principaux hôpitaux du pays reprenait du service.</p><p>Sur le réseau social X, le Premier ministre haïtien Alix Didier Fils-Aimé a indiqué que la police et l'armée nationales, appuyées par des mercenaires étrangers et des soldats salvadoriens, \"sont à pied d'œuvre contre les bandits à Carrefour\", une ville côtière voisine de la capitale qui subit l'emprise d'un gang depuis trois ans.</p><p>Un mois après le déploiement de troupes salvadoriennes décidé par le président Nayib Bukele, le chef du gouvernement a adressé un avertissement direct : \"À toutes les coalitions de gangs\", a-t-il lancé, \"je leur dis que la bataille a changé de phase.\"</p><p>À l'image d'une grande partie du territoire national livrée à des groupes armés violents, Carrefour ne dispose plus ni de maire ni de forces policières. Cette localité constitue pourtant un point de passage obligé sur la route nationale N°2, un axe stratégique permettant habituellement de rejoindre le sud-ouest d'Haïti, mais désormais sous la coupe de bandes armées.</p><p>Dans un communiqué, la police nationale haïtienne a précisé avoir \"assuré le transport\" des militaires salvadoriens vers une base navale située à Carrefour afin qu'ils y prennent leurs quartiers. Ce déploiement semble avoir provoqué une vive tension sur place mercredi, les forces de l'ordre ayant confirmé qu'un commissariat inoccupé avait été visé par un incendie \"provoqué par les gangs\".</p><h2>Une nouvelle dynamique sécuritaire en Haïti</h2><p>Cette intervention conjointe réunissant la police, l'armée haïtienne, des mercenaires étrangers et des soldats salvadoriens illustre une évolution notable de la situation en Haïti. L'arrivée fin octobre du contingent de 2 500 militaires salvadoriens, déployés indépendamment de la Force de répression des gangs soutenue par l'ONU, a insufflé une nouvelle vigueur à la lutte contre ces groupes criminels. Dès lundi, la police avait d'ailleurs fait état d'une \"vaste opération\" menée dans un secteur proche de Carrefour.</p><p>Parallèlement, sous haute escorte policière, le Premier ministre a inauguré mercredi la réouverture d'un des plus grands hôpitaux du pays, situé au cœur de la capitale. Également appelé Hôpital général, l'Hôpital de l'Université d'État d'Haïti (HUEH) était resté fermé depuis février 2024 à la suite d'attaques et de saccages perpétrés par des gangs. Une précédente tentative de réouverture fin 2024 avait d'ailleurs été sabotée dans la violence par ces mêmes bandes, coûtant la vie à deux journalistes et à un policier.</p><p>Selon le ministère de la Santé, cette journée de mercredi marque le \"début de la reprise progressive des activités\" au sein de l'établissement. De son côté, la police a annoncé la mise en place d'un \"premier dispositif de sécurité\" aux abords du site afin de \"permettre la reprise des activités médicales dans de bonnes conditions de sécurité\".</p>",
+      "featured_image": "https://s.france24.com/media/display/55d93bdc-eebd-11f1-a1b2-7347ce762d59/w:1280/p:16x9/AP26336799959122.jpg",
+      "inline_images": [],
+      "seo_title": "Haïti : nouvelle opération contre les gangs à Carrefour",
+      "seo_description": "Les forces haïtiennes et salvadoriennes interviennent à Carrefour contre les gangs, tandis qu'un grand hôpital de Port-au-Prince rouvre.",
+      "scraped_at": "2026-12-03T03:01:27.706144+00:00"
+    },
     {
       "hash": "7340b66b61729a37",
       "lang": "fr",
@@ -729,18 +741,6 @@
       "seo_title": "محكمة المحاسبات: أكثر من 30 مهمة رقابية سنويًا",
       "seo_description": "أكدت محكمة المحاسبات إنجاز أكثر من 30 مهمة رقابية سنويًا تشمل رقابة الأداء والمالية، مشددة على دورها في حماية المال العام وتقييم السياسات العمومية.",
       "scraped_at": "2026-12-02T12:01:41.739016+00:00"
-    },
-    {
-      "hash": "3b7933bb4153240e",
-      "lang": "ar",
-      "category": "society-health",
-      "title": "انقطاع واضطراب في المياه بعدة مناطق بولاية منوبة",
-      "content_html": "<p>أعلنت الجهات المعنية باستغلال وتوزيع المياه في إقليم منوبة، عن تسجيل تذبذب وانقطاع في إمدادات الماء الصالح للشرب في عدد من الأحياء والجهات، نتيجة عطب طارئ وفجئي حدث صباح الأربعاء 2 ديسمبر 2026 على مستوى قناة الجلب الرئيسية ذات قطر 300 مم على طريق البطان باتجاه الجديدة.</p><p>وتتأثر بهذا الخلل المؤقت في التزويد كل من مناطق المنصورة 1، والمنصورة 2، إضافة إلى المنصورة 3، فضلاً عن حي النجاة ومنطقتي الزاهرة والحثرمين.</p><p>هذا ومن المرتقب أن تعود المياه للتدفق بشكل تدريجي في شبكات التوزيع بهذه المناطق فور استكمال الفرق الفنية لأشغال الإصلاح اللازمة للعطب، وذلك ابتداءً من الساعة الثانية بعد الظهر (14:00) من نفس اليوم.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1796210628.webp",
-      "inline_images": [],
-      "seo_title": "انقطاع المياه بمناطق في منوبة وإصلاح العطب المرتقب",
-      "seo_description": "اضطراب وانقطاع في إمدادات المياه بعدة مناطق في منوبة بسبب عطب مفاجئ، واستئناف التزويد تدريجياً فور إتمام الصيانة.",
-      "scraped_at": "2026-12-02T12:02:16.513660+00:00"
     }
   ]
 }
