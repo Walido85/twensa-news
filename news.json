@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-03T04:01:37.867753+00:00",
+  "updated_at": "2026-12-03T05:01:02.174086+00:00",
   "items": [
+    {
+      "hash": "9eed4018e54029e6",
+      "lang": "fr",
+      "category": "world",
+      "title": "Bougainville conteste le rejet de son indépendance par la Papouasie-Nouvelle-Guinée",
+      "content_html": "<p>\"Je ne considère pas que cette décision du Parlement national soit la réponse définitive au destin de Bougainville\", a déclaré le président du territoire insulaire autonome, Ishmael Toroama, un ancien commandant rebelle durant la guerre civile des années 1980.</p><p>\"Le gouvernement et les dirigeants de Bougainville sont liés par le mandat donné par le peuple pour poursuivre l'indépendance, et nous y restons pleinement engagés\", a-t-il ajouté.</p><p>En 2019, 97 % des électeurs de Bougainville, archipel situé à l'extrême-est de la Papouasie Nouvelle-Guinée et dont les 350.000 habitants se considèrent ethniquement et culturellement distincts, avaient voté pour la création d'un État indépendant. Mais l'issue du scrutin restait soumise à une ratification de ce référendum par le Parlement national.</p><p>Après plusieurs reports, les députés papouasiens se sont finalement prononcés contre. Une issue largement attendue en raison des craintes de créer un précédent pour d'autres régions agitées du pays, et de perdre l'accès aux importantes richesses minières de Bougainville.</p><p>Selon les règles fixées par le gouvernement, le référendum ne pouvait être ratifié qu'à une majorité des trois quarts des 118 députés. Au final, 81 ont voté contre et 25 pour.</p><p>\"Ce résultat était attendu et prévisible compte tenu des manœuvres malveillantes du président du Parlement qui a imposé unilatéralement le seuil des trois quarts des voix, en violation des accords existants\", s'est plaint le vice-président de Bougainville, Ezekiel Masatt.</p><figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/11926c94-eeb5-11f1-81c5-bb901a9e300d/w:980/503d3d9e4c2f667dcbdc37de5150a543c0e09279.jpg\" alt=\"Le Premier ministre de Papouasie-Nouvelle-Guinée, James Marape, s'exprime face au Parlement, le 2 décembre 2026 à Port Moresby\" /></figure><p>Le Premier ministre de Papouasie-Nouvelle-Guinée, James Marape, a suggéré que la question de l'indépendance soit réexaminée dans 15 ans. Ce à quoi M. Masatt a répondu qu'il n'existait \"aucun appétit pour de nouvelles discussions\".</p><p>Les dirigeants bougainvilléens ont dit viser l'indépendance d'ici la fin de la décennie, avec pour commencer une déclaration d'autonomie prévue en septembre 2027.</p><p>Selon Henry Ivarature, professeur au Pacific Security College de Canberra, l'avenir de l'archipel est incertain.</p><p>\"Il existe, bien sûr, la possibilité que Bougainville déclare unilatéralement son indépendance vis-à-vis de la Papouasie-Nouvelle-Guinée, mais je ne suis pas certain que cela sera reconnu par la communauté internationale\", a-t-il déclaré.</p><p>De riches filons de cuivre et d'or ont été découverts dans la vallée de Panguna, à Bougainville, dans les années 1960. La mine est rapidement devenue une source de colère pour les riverains, les propriétaires fonciers locaux voyant leur vallée ravagée par les déchets industriels tout en percevant très peu de retombées économiques.</p><p>Ces griefs ont alimenté une révolte qui a dégénéré en guerre civile à la fin des années 1980, faisant quelque 15.000 morts des deux côtés avant qu’un cessez-le-feu ne soit conclu en 1998. Au terme de l'accord de paix signé en 2001, la Papouasie-Nouvelle-Guinée avait accepté que Bougainville puisse organiser un référendum d'autodétermination.</p>",
+      "featured_image": "https://s.france24.com/media/display/12a6fadc-eeb5-11f1-8dac-bb901a9e300d/w:1280/p:16x9/aaae972ccf9fb5922e203025e975b769abf508b2.jpg",
+      "inline_images": [
+        "https://s.france24.com/media/display/11926c94-eeb5-11f1-81c5-bb901a9e300d/w:980/503d3d9e4c2f667dcbdc37de5150a543c0e09279.jpg"
+      ],
+      "seo_title": "Bougainville conteste le rejet de son indépendance",
+      "seo_description": "Le président de Bougainville rejette la décision du Parlement papouasien de refuser l'indépendance de l'archipel, malgré un vote massif en 2019.",
+      "scraped_at": "2026-12-03T05:00:59.459260+00:00"
+    },
     {
       "hash": "962ef6f7f9c7cbcb",
       "lang": "fr",
@@ -729,18 +743,6 @@
       "seo_title": "تطاوين: دخول مركزي الصحة بالمزطورية والزهراء حيز الاستغلال",
       "seo_description": "بدء العمل بمركزي الصحة الأساسية بالمزطورية والزهراء في تطاوين لتقريب الخدمات الطبية وتخفيف التنقل، بتكلفة مالية هامة.",
       "scraped_at": "2026-12-02T12:40:41.352197+00:00"
-    },
-    {
-      "hash": "63a3870daed16f57",
-      "lang": "ar",
-      "category": "economy",
-      "title": "إستراتيجية الوزارة ومقاربة الدولة: التحكم في الأسعار أولوية قصوى",
-      "content_html": "<p>أوضح حسام الدين التويتي أن النسخة الثالثة مرتقبة للخروج بتوصيات تخص مدى فاعلية التدابير المعتمدة والمشاركة التطوعية لمختلف الأطراف المتدخلة في منظومة الأسعار، والذي يُمثّل ملفاً ساخناً يتصدر سلم أولويات الوزارة، مجسماً التوجهات الاقتصادية والاجتماعية للدولة، وذلك خلال كلمته الافتتاحية لفعاليات اليوم الوطني للمنافسة بتونس في دورته الثالثة التي انعقدت تحت شعار \"سياسات المنافسة ودورها في التحكم في الأسعار\".</p>\n<p>ولفت الانتباه إلى أن الانخراط الطوعي للفاعلين الاقتصاديين وأطراف المجتمع المدني في حراك التخفيضات السعرية بمقرات البيع المباشر، بدءاً من المُنتِج وصولاً إلى المستهلك، فضلاً عن نقاط البيع ذات التخفيضات التفاضلية، يُعد برهاناً واضحاً على ثمار المبادرات التشاركية. وشدد على أن لقاء اليوم يُمثل محطة هامة للتباحث بهدف استقطاب أكبر عدد ممكن من عناصر المنظومة الاقتصادية والمجتمع المدني، واستكشاف رؤى كافة الشركاء بخصوص ملف ضبط الأسعار بهدف تعديل خطط العمل الميدانية وتهيئة الأجواء لضمان نجاعتها عملياً، ليبقى المواطن التونسي دائماً هو البوصلة والركيزة الأساسية لأي إصلاح في السياسات العامة أو المبادرات الخاصة.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1796213182.webp",
-      "inline_images": [],
-      "seo_title": "التحكم في الأسعار محور إستراتيجية الوزارة ومقاربة الدولة",
-      "seo_description": "تعرف على تفاصيل اليوم الوطني للمنافسة في تونس ودور التحكم في الأسعار كأولوية إستراتيجية ومجتمعية للوزارة والدولة.",
-      "scraped_at": "2026-12-02T12:42:38.369718+00:00"
     }
   ]
 }
