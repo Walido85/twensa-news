@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-04T04:01:28.642537+00:00",
+  "updated_at": "2026-12-04T05:01:54.349593+00:00",
   "items": [
+    {
+      "hash": "eb5a68e9d1131be4",
+      "lang": "fr",
+      "category": "world",
+      "title": "États-Unis : Décès à 92 ans d'Alvin Hellerstein, le juge fédéral chargé du dossier Maduro",
+      "content_html": "<p>Le juge fédéral américain Alvin Hellerstein s'est éteint mercredi 28 octobre à l'âge de 92 ans, a-t-on appris auprès du tribunal de New York où il siégeait. Le magistrat était tout particulièrement chargé de la procédure judiciaire visant le président vénézuélien déchu, Nicolas Maduro.</p><p>Comptant parmi les doyens des juges fédéraux aux États-Unis, sa faculté à conduire le futur procès de l'ex-chef d'État du Venezuela, poursuivi pour des accusations de trafic de stupéfiants et de torture, suscitait des interrogations.</p><p>Au cours d'une récente audience, le magistrat Alvin Hellerstein s'était d'ailleurs montré profondément éprouvé, éprouvant par moments de la peine à s'exprimer.</p><p>À la suite de leur arrestation spectaculaire par l'armée américaine en début d'année, Nicolas Maduro, âgé de 63 ans, et sa compagne Cilia Flores, 70 ans, mise en cause à ses côtés, sont incarcérés dans un établissement pénitentiaire de Brooklyn, à New York.</p><h2>Du 11-Septembre à l'affaire BNP Paribas</h2><p>Natif de New York en 1933 et diplômé de l'université Columbia, il avait débuté son parcours professionnel comme avocat militaire au sein des services juridiques des forces armées à la fin des années 1950.</p><p>Alvin Hellerstein a par la suite exercé en cabinet privé en tant qu'avocat jusqu'en 1998, année où il fut nommé à la magistrature sous la présidence du démocrate Bill Clinton.</p><p>Le magistrat a entre autres dirigé les poursuites engagées contre Hugo Carvajal, l'ancien patron du renseignement militaire sous la présidence d'Hugo Chávez, qui s'est reconnu coupable de trafic de drogue et reste dans l'attente de sa sentence.</p><p>Dans ce même dossier, le juge Hellerstein avait déjà prononcé en 2024 une peine de plus de 20 ans de prison à l'encontre d'une autre figure vénézuélienne, l'ex-général Cliver Alcalá.</p><p>Il est également intervenu dans des procédures civiles découlant des attentats du 11-Septembre, ainsi que dans des dossiers sensibles touchant aux traitements infligés par la CIA aux détenus accusés de terrorisme, ou aux exactions commises dans des prisons militaires américaines en Irak et en Afghanistan.</p><p>Par ailleurs, en octobre de l'année dernière, ce haut magistrat avait présidé le procès ayant mené à la condamnation de la banque française BNP Paribas pour complicité d'exactions perpétrées au Soudan.</p>",
+      "featured_image": "https://s.france24.com/media/display/03fc7ce6-d2fe-11f1-a7b8-efcc5769f1db/w:1280/p:16x9/2026-10-08T171620Z-1636244633-RC25ZNAVWNT2-RTRMADP-3-USA-VENEZUELA-MADURO-FLORES.jpg",
+      "inline_images": [],
+      "seo_title": "Mort du juge américain Alvin Hellerstein à 92 ans",
+      "seo_description": "Le juge fédéral américain Alvin Hellerstein, en charge du dossier Nicolas Maduro et de procès historiques, est décédé à New York à l'âge de 92 ans.",
+      "scraped_at": "2026-12-04T05:01:52.342723+00:00"
+    },
     {
       "hash": "9c3b5884f1b5ca74",
       "lang": "fr",
@@ -749,18 +761,6 @@
       "seo_title": "مورينيو يدافع عن بلينغهام ويصفه بـ بريء خلف القضبان",
       "seo_description": "مدرب ريال مدريد جوزيه مورينيو يشن هجوماً حاداً بسبب إيقاف جود بلينغهام، منتقداً قرارات التحكيم وتقنية الفيديو عقب الفوز على ريال سوسيداد.",
       "scraped_at": "2026-12-03T12:02:14.594787+00:00"
-    },
-    {
-      "hash": "0c7facd5db886c88",
-      "lang": "ar",
-      "category": "society-health",
-      "title": "جريمة قتل بشعة في سوسة: شاب ينهي حياة والده ويهرب",
-      "content_html": "<p>أفادت مصادر مطلعة بأن المشتبه فيه، البالغ من العمر 39 عاماً، كان قد استعاد حريته ومغادرة السوار المؤسسي السجني منذ حوالي 20 يوماً فقط، عقب إنهاء فترة عقوبة محكوم بها في قضايا تتعلق باستهلاك المواد المخدرة.</p><p>وبيّنت نفس المصادر الأمنية أن الجاني عمد إلى الفرار مباشرة إثر تنفيذه لتلك الجريمة الشنيعة داخل حي الرياض بولاية سوسة، حيث تتواصل في الأثناء عمليات التمشيط والبحث المكثفة بغية القبض عليه وتقديمه للعدالة.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1796298759.webp",
-      "inline_images": [],
-      "seo_title": "جريمة قتل في سوسة: شاب يقتل والده ويفر إلى جهة مجهولة",
-      "seo_description": "تفاصيل جريمة قتل اهتز لها حي الرياض بسوسة حيث اقدم شاب حديث الخروج من السجن على قتل والده والفرار وسط تحريات أمنية مكثفة للقبض عليه.",
-      "scraped_at": "2026-12-03T12:02:53.099207+00:00"
     }
   ]
 }
