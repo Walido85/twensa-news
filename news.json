@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-07T03:47:27.912465+00:00",
+  "updated_at": "2026-12-07T06:01:14.534763+00:00",
   "items": [
+    {
+      "hash": "dd0d2969c8fb09b5",
+      "lang": "fr",
+      "category": "world",
+      "title": "Disparition du vol MH370 : les opérations de recherche officiellement relancées",
+      "content_html": "<p>Les autorités malaisiennes ont officialisé ce lundi 7 décembre la reprise des investigations autour de l'avion du vol MH370, ranimant ainsi l'espoir de résoudre l'un des plus grands mystères de l'histoire de l'aviation civile après plus de dix ans d'interrogation.</p><p>\"Les opérations seront menées par le navire de recherche en eaux profondes Armada 86-05 dans une zone cible désignée de l'océan Indien sud, identifiée par des évaluations techniques comme présentant la plus forte probabilité de localiser l'appareil\", a indiqué le ministère des Transports dans un communiqué.</p><p>Pour rappel, le 8 mars 2014, un Boeing 777 de Malaysia Airlines assurant la liaison entre Kuala Lumpur, capitale de la Malaisie, et Pékin, avec à son bord 239 personnes, s'était volatilisé des écrans radars.</p><p>La majorité des passagers, soit les deux tiers, étaient de nationalité chinoise, tandis que les autres provenaient notamment de Malaisie, d'Indonésie, d'Australie, d'Inde, des États-Unis, des Pays-Bas et de France.</p><p>À l'occasion du douzième anniversaire de cette disparition tragique en mars 2026, les proches des victimes chinoises avaient adressé une lettre ouverte pour déplorer le manque de transparence et d'informations durant la précédente phase de prospection.</p><p>Il convient de rappeler que la société Ocean Infinity avait tenté sans succès de retrouver l'épave en 2018, emboîtant le pas à l'Australie qui avait pour sa part piloté des recherches d'envergure durant trois ans, s'achevant en janvier 2017.</p>",
+      "featured_image": "https://s.france24.com/media/display/b99b9faa-f202-11f1-b2b8-dbc46eed09f8/w:1280/p:16x9/AP25337141334699-1.jpg",
+      "inline_images": [],
+      "seo_title": "Vol MH370 : reprise des recherches sous haute surveillance",
+      "seo_description": "La Malaisie relance les recherches du vol MH370 disparu en 2014. Un navire spécialisé explore une nouvelle zone de l'océan Indien sud.",
+      "scraped_at": "2026-12-07T06:01:09.193926+00:00"
+    },
     {
       "hash": "0a86c9359dc9cc4b",
       "lang": "fr",
@@ -748,18 +760,6 @@
       "seo_title": "وزيرة العدل تشدد على حسن تطبيق السياسة الجزائية",
       "seo_description": "أشرفت وزيرة العدل ليلى جفال على ندوة النيابة العمومية لتأكيد حسن تطبيق السياسة الجزائية وترشيد العقوبات السالبة للحرية وتعزيز ثقة المتقاضين.",
       "scraped_at": "2026-12-06T12:02:02.058356+00:00"
-    },
-    {
-      "hash": "116aba2324faaa0c",
-      "lang": "ar",
-      "category": "sports",
-      "title": "الاتحاد المنستيري يستعيد خدمات مازن سلامة في مواجهة مستقبل المرسى",
-      "content_html": "<p>يستقبل الاتحاد الرياضي المنستيري، اليوم الأحد 6 ديسمبر 2026، ضيفه مستقبل المرسى على أرضية ملعب مصطفى بن جنات بالمنستير، بداية من الساعة الثانية زوالاً، وذلك لحساب الجولة العاشرة من منافسات بطولة الرابطة المحترفة الأولى لكرة القدم. ويدخل أبناء عاصمة الرباط هذه المواجهة بتطلعات مواصلة نتائجهم الإيجابية وتعزيز مسيرتهم في البطولة، متسلحين بالدعم الجماهيري الغفير المتوقع حضوره في المدرجات.</p><p>وتسجل تشكيلة الفريق المنستيري عودة اللاعب مازن سلامة بعد استيفائه عقوبة الإنذار الثالث، ليغدو جاهزاً للظهور مجدداً في المنافسات الرسمية ويمثل حلاً إضافياً مهماً للجهاز الفني لتعزيز الرصيد البشري. وفي المقابل، تواصل المتاعب الصحية تغييب كل من أحمد بوعصيدة وميراس بن حسن بالإضافة إلى غادياغا، الأمر الذي يضع الإطار الفني أمام حتمية التعامل الجيد مع هذه الغيابات وإيجاد الحلول التكتيكية الكفيلة بالحفاظ على توازن المجموعة في مختلف الخطوط.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1796556017.webp",
-      "inline_images": [],
-      "seo_title": "الاتحاد المنستيري يستعيد مازن سلامة ضد مستقبل المرسى",
-      "seo_description": "الاتحاد المنستيري يواجه مستقبل المرسى في الجولة العاشرة من الرابطة المحترفة الأولى، مع عودة اللاعب مازن سلامة وتواصل غيابات أخرى لأسباب صحية.",
-      "scraped_at": "2026-12-06T12:02:34.141489+00:00"
     }
   ]
 }
