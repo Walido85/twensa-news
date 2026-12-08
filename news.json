@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-08T00:01:04.307726+00:00",
+  "updated_at": "2026-12-08T01:02:15.790308+00:00",
   "items": [
+    {
+      "hash": "b55bb8f2d6403367",
+      "lang": "fr",
+      "category": "world",
+      "title": "Vers les lunes de Mars : une mission spatiale avec technologie française",
+      "content_html": "<p>Une sonde spatiale accompagnée de deux dispositifs français a entamé, ce mardi 20 octobre, une épopée vers les satellites naturels de Mars. L'objectif est de réaliser une prouesse technique inédite : collecter des échantillons sur place afin de percer les mystères entourant la formation du Système solaire et l'émergence de la vie sur notre planète.</p><p>Le projet Martian Moons eXploration (MMX) est le fruit d'une coopération internationale unissant l'agence spatiale japonaise (Jaxa), le Centre national d'études spatiales (Cnes) français, la Nasa, l'Agence spatiale européenne (ESA) ainsi que le Centre aérospatial allemand (DLR). Cette initiative pourrait également poser les jalons d'une future exploration humaine de l'espace.</p><p>Le lanceur H3, qui transporte la sonde MMX ainsi que les deux contributions françaises — un rover et un spectromètre — a quitté le centre spatial de Tanegashima, situé au sud du Japon, ce mardi à 4 h 41 (19 h 41 GMT lundi), selon les images diffusées par l'agence spatiale nippone. Malgré l'heure matinale, une foule de citoyens japonais a suivi le lancement en direct, multipliant les messages de soutien sur les réseaux sociaux.</p><p>Plus d'une heure après le décollage, la Jaxa a confirmé que la sonde s'était détachée avec succès du lanceur, entamant ainsi son périple vers la zone martienne. « J'avais rêvé de ce jour, je suis incroyablement heureuse et soulagée », a confié la scientifique Mari Aida.</p><h2>Trois ans en orbite autour de Phobos, l'une des lunes de Mars</h2><p>L'arrivée de la sonde aux abords de Mars est prévue pour août 2027. Elle stationnera durant trois ans à proximité de la planète rouge, en orbite autour de Phobos, l'une de ses deux lunes, avant de s'y poser pour récolter au moins dix grammes de matériaux.</p><p>Préalablement, le rover franco-allemand baptisé Idefix, clin d'œil au célèbre compagnon d'Astérix, deviendra le premier engin de l'histoire à explorer la surface de Phobos. Il aura pour mission d'analyser le terrain et de guider la sonde pour garantir un atterrissage sécurisé.</p><p>Par ailleurs, Mirs, un spectromètre conçu par le Cnes et l'Observatoire de Paris-PSL, servira à « guider les chercheurs dans le choix des zones les plus pertinentes pour les prélèvements », précise l'astronome Antonella Barucci, responsable scientifique de l'instrument.</p><blockquote>« Le prélèvement d'échantillons sur Phobos sera une première mondiale », a souligné le chef du projet MMX, Yasuhiro Kawakatsu. La Jaxa a précisé que la mission évaluerait aussi l'usage de Phobos comme « station spatiale naturelle », une étape jugée « essentielle pour l'exploration habitée » de Mars.</blockquote><h2>En quête d'indices sur les origines mêmes de la vie</h2><p>La mission prévoit également d'observer Deimos, la seconde lune, sans toutefois s'y poser, avant d'entamer son retour vers la Terre.</p><p>La Jaxa espère que ces données permettront de comprendre la formation de Mars et de ses satellites, des informations cruciales pour saisir les mécanismes de naissance du Système solaire.</p><p>MMX apportera un éclairage sur « les processus de transport ayant acheminé l'eau, les éléments volatils et les composés organiques depuis les zones externes du Système solaire vers les planètes rocheuses internes (Mercure, Vénus, la Terre et Mars), ce qui a pu influencer l'habitabilité de ces mondes », expliquait en août l'astrophysicien français Patrick Michel, directeur de recherches au CNRS.</p><figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/ae8b1f44-cb94-11f1-a571-2d1c143cdef3/w:980/37091ba1ca44141dc742b0a49f557605fef5b333.jpg\" alt=\"Un module de propulsion et les modules d’exploration et de retour composant la sonde Martian Moons eXploration (MMX), au centre spatial de Tanegashima, au Japon, le 13 août 2026.\" /></figure><p>« Si Phobos et Deimos sont effectivement des vestiges de ces systèmes de transport primitifs, ils pourraient renfermer des indices sur les origines mêmes de la vie », avait-il ajouté lors de la phase préparatoire.</p><p>Le Japon possède déjà une expertise dans le retour d'échantillons spatiaux, notamment grâce à la sonde Hayabusa-2 qui, en 2020, avait rapporté 5,4 grammes de roches prélevées sur un astéroïde lointain.</p><p>Les agences américaine et chinoise sont également engagées dans cette course aux échantillons martiens. Le rover Perseverance de la Nasa, actif sur la planète rouge depuis 2021, a déjà collecté des échantillons, bien que le programme ait été freiné par une décision du Congrès américain en janvier dernier. De son côté, la Chine prévoit le lancement de sa mission Tianwen-3 vers 2028, avec un retour d'échantillons espéré pour 2031, potentiellement avant celui de MMX.</p>",
+      "featured_image": "https://s.france24.com/media/display/af16faf0-cb94-11f1-9e48-2d1c143cdef3/w:1280/p:16x9/1329e57e1d2112e42b31f522a1d6229f84f9f886.jpg",
+      "inline_images": [
+        "https://s.france24.com/media/display/ae8b1f44-cb94-11f1-a571-2d1c143cdef3/w:980/37091ba1ca44141dc742b0a49f557605fef5b333.jpg"
+      ],
+      "seo_title": "Mission spatiale : une sonde japonaise en route vers Mars",
+      "seo_description": "Une sonde japonaise, équipée de technologies françaises, a décollé vers les lunes de Mars pour une mission historique de collecte d'échantillons.",
+      "scraped_at": "2026-12-08T01:02:10.750420+00:00"
+    },
     {
       "hash": "47c80bc3b05c7ddb",
       "lang": "fr",
@@ -740,18 +754,6 @@
       "seo_title": "Mostra de Venise : Naza, le documentaire choc sur Gaza",
       "seo_description": "Découvrez Naza, le film choc présenté à Venise par Yuval Abraham et Rachel Szor, qui dévoile les méthodes technologiques de l'armée à Gaza.",
       "scraped_at": "2026-12-07T12:02:57.525145+00:00"
-    },
-    {
-      "hash": "652a8c161e05360b",
-      "lang": "ar",
-      "category": "tunisia",
-      "title": "جندوبة: اضطراب وانقطاع في توزيع مياه الشرب بعدة أحياء",
-      "content_html": "<p>أفاد إقليم الشركة الوطنية لاستغلال وتوزيع المياه بمدينة جندوبة بتسجيل اضطرابات وانقطاعات في تزويد المياه الصالحة للشرب، وذلك بداية من الساعة الرابعة بعد ظهر اليوم الاثنين، حيث يشمل هذا الانقطاع كلاً من حي الفائز، وحي الرياض، إضافة إلى أحياء شارع 9 أفريل بوسط المدينة.</p><p>وعزت الشركة في بيان لها هذا الانقطاع إلى برمجة أشغال ربط خاصة بقناة توزيع يبلغ قطرها 315 مم، وذلك في نطاق تنفيذ مشروع تهذيب شارع 9 أفريل بجندوبة المدينة.</p><p>كما أكدت المؤسسة أنه يتوقع أن يعود التزويد بالماء بصفة تدريجية انطلاقاً من منتصف الليل من اليوم نفسه، عقب الانتهاء من الأشغال التي ستبقى مستمرة دون توقف وعلى مدار الساعة، وفق ما جاء في البيان ذاته.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1796641087.webp",
-      "inline_images": [],
-      "seo_title": "انقطاع مياه الشرب بعدد من أحياء مدينة جندوبة اليوم",
-      "seo_description": "أعلنت الشركة الوطنية لاستغلال وتوزيع المياه بجندوبة عن انقطاع مياه الشرب بعدد من الأحياء بسبب أشغال ربط القنوات. تفاصيل العودة التدريجية للخدمة.",
-      "scraped_at": "2026-12-07T11:00:52.920433+00:00"
     }
   ]
 }
