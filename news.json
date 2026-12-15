@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-15T00:03:08.042227+00:00",
+  "updated_at": "2026-12-15T01:01:55.662286+00:00",
   "items": [
+    {
+      "hash": "4900e9463d8c7296",
+      "lang": "fr",
+      "category": "world",
+      "title": "États-Unis : la justice rejette les poursuites contre l'ancien directeur du FBI James Comey",
+      "content_html": "<p>La justice américaine a rejeté, le lundi 14 décembre, les poursuites qui visaient James Comey. L'ex-directeur du FBI était accusé d'avoir divulgué des informations classées secret défense, marquant ainsi un second revers judiciaire pour l'administration Trump face à l'un de ses plus fervents opposants.</p><p>Le magistrat responsable du dossier a considéré que l'accusation n'était pas parvenue à obtenir son inculpation devant un « grand jury » — ce panel de citoyens chargé, d'après le système judiciaire des États-Unis, d'évaluer si les éléments à charge sont suffisants — avant l'échéance du délai de prescription de dix ans.</p><p>Le département de la Justice reprochait à James Comey d'avoir transmis ce document confidentiel à une « personne qui n'était pas habilitée à la recevoir » en octobre 2016, époque où il se trouvait à la tête du FBI.</p><h2>Actions punitives sous l'administration Trump</h2><p>Auparavant, James Comey avait fait l'objet d'une inculpation en septembre 2025 pour faux témoignage sous serment devant le Congrès. Cette procédure s'était soldée par une annulation prononcée par une juge fédérale, en raison de l'illégalité estimée de la nomination de la procureure à l'origine de l'action judiciaire.</p><p>De nouvelles poursuites avaient été lancées contre lui en avril 2026, où on l'accusait d'avoir proféré des menaces de mort à l'encontre de Donald Trump dans une publication sur Instagram. Sur le cliché retiré par la suite, des coquillages disposés sur le sable dessinaient l'inscription « 86 47 », le premier chiffre étant occasionnellement employé pour évoquer le désir d'éliminer une personne, tandis que le second pouvait renvoyer au 47e président des États-Unis.</p><p>Dans sa décision rendue lundi, le juge Trevor McFadden, désigné à son poste par Donald Trump, a souligné que le « pouvoir exécutif ne disposait pas d'un pouvoir illimité pour engager des poursuites et sanctionner à sa guise ».</p><p>Toutefois, le jugement ne proscrit pas l'éventualité de nouvelles poursuites gouvernementales à l'encontre de James Comey. Depuis sa réinstallation à la présidence, le chef d'État américain a engagé de nombreuses initiatives répressives visant ceux qu'il juge hostiles, favorisant en particulier les actions pénales menées contre ses opposants politiques.</p>",
+      "featured_image": "https://s.france24.com/media/display/c6932f14-f812-11f1-80a4-a9ed2c28c102/w:1280/p:16x9/AP25268458319853.jpg",
+      "inline_images": [],
+      "seo_title": "USA : rejet des poursuites contre l'ex-chef du FBI",
+      "seo_description": "Un juge américain rejette les poursuites visant James Comey, ex-patron du FBI, ce qui constitue un nouvel échec judiciaire pour l'administration Trump.",
+      "scraped_at": "2026-12-15T01:01:51.023385+00:00"
+    },
     {
       "hash": "747343394639f5ee",
       "lang": "ar",
@@ -729,18 +741,6 @@
       "seo_title": "الاحتلال يعتقل 116 مواطناً ويهدم منزلاً بالخليل",
       "seo_description": "قوات الاحتلال تعتقل 116 مواطناً في الضفة والقدس وتهدم منزلاً في الخليل، وسط مناشدات للتحرك العاجل لحماية مبانٍ سكنية مرخصة مهددة بالهدم.",
       "scraped_at": "2026-12-14T12:01:26.837035+00:00"
-    },
-    {
-      "hash": "f75eb36ee3cf66cc",
-      "lang": "ar",
-      "category": "tunisia",
-      "title": "القلعة الكبرى: القبض على عنصر خطير صادر بحقه 22 منشور تفتيش",
-      "content_html": "<p>نجحت الوحدات الأمنية التابعة لمركز الأمن الوطني بالقلعة الكبرى في إيقاف شخص يُصنّف إجرامياً بالخطير، وذلك بعد ثبوت صدور 22 منشور تفتيش في حقه من قبل الجهات الأمنية والقضائية، على خلفية ضلوعه في عدة قضايا تشمل ترويج المواد المخدرة، والسرقة، والاعتداء بالعنف، إلى جانب تكوين وفاق إجرامي.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1797248913.webp",
-      "inline_images": [],
-      "seo_title": "القلعة الكبرى: إيقاف عنصر خطير محل 22 منشور تفتيش",
-      "seo_description": "أوقفت وحدات الأمن الوطني بالقلعة الكبرى عنصراً خطيراً صادراً بحقه 22 منشور تفتيش لتورطه في قضايا مخدرات وسرقة وعنف وتكوين وفاق إجرامي.",
-      "scraped_at": "2026-12-14T12:02:24.873267+00:00"
     }
   ]
 }
