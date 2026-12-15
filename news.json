@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-15T02:02:14.608428+00:00",
+  "updated_at": "2026-12-15T03:02:23.000629+00:00",
   "items": [
+    {
+      "hash": "402ae536e61bbf50",
+      "lang": "fr",
+      "category": "world",
+      "title": "Venezuela : 1 200 personnes graciées, parmi lesquelles des prisonniers politiques",
+      "content_html": "<p>Ce lundi 14 décembre, la présidente vénézuélienne par intérim, Delcy Rodriguez, a officialisé la grâce de 1 200 personnes, incluant notamment des prisonniers politiques.</p><p>Lors d'une allocution retransmise à la télévision publique, Delcy Rodriguez a précisé que ce décret présidentiel \"bénéficie à plus d'un millier de personnes poursuivies ou condamnées pour des actes de violence et de déstabilisation politique\".</p><p>Selon ses explications, environ 300 des personnes concernées sont \"privées de liberté\", tandis que les autres sont placées sous liberté surveillée ou purgent leurs peines selon des modalités alternatives à la prison. Bien que Delcy Rodriguez n'ait pas rendu publique l'identité des personnes graciées, un haut responsable gouvernemental a affirmé que des militaires figurent sur la liste.</p><p>Cette décision survient onze mois après l'enlèvement du président Nicolas Maduro lors d'une intervention militaire menée par les États-Unis, alors même que le secrétaire d'État américain, Marco Rubio, insiste pour que tous les prisonniers politiques soient libérés.</p><h2>Une mesure présentée comme \"la plus grande grâce de l'histoire\"</h2><p>\"Nous avons été au bord d'un affrontement fratricide. L'histoire n'effacera pas ces agissements et nous ne les effaçons pas non plus aujourd'hui\", a soutenu Delcy Rodriguez. Elle a également souligné qu'il s'agit de \"la plus grande grâce de l'histoire\", qu'elle juge \"à la mesure du niveau de réconciliation\" nécessaire au Venezuela.</p><p>Pour rappel, le pays avait connu une forte vague de répression à l'issue du scrutin présidentiel de 2024, marqué par la proclamation de la victoire de Nicolas Maduro et les accusations de fraude portées par l'opposition. Des milliers d'opposants et de simples citoyens avaient alors été incarcérés, poussant de nombreux autres Vénézuéliens à fuir le pays.</p><p>À la suite du renversement de Nicolas Maduro, Delcy Rodriguez avait déjà fait adopter en février une amnistie ayant mené à la libération de près d'un millier de prisonniers politiques. Toutefois, l'ONG Foro Penal avait dénoncé le maintien derrière les barreaux de plus de 300 autres personnes.</p>",
+      "featured_image": "https://s.france24.com/media/display/61398e4c-f82b-11f1-8c5f-85715af6f68d/w:1280/p:16x9/AP26335792620583.jpg",
+      "inline_images": [],
+      "seo_title": "Venezuela : grâce présidentielle pour 1 200 personnes",
+      "seo_description": "La présidente par intérim du Venezuela, Delcy Rodriguez, a annoncé la grâce de 1 200 personnes, incluant des prisonniers politiques et des militaires.",
+      "scraped_at": "2026-12-15T03:02:18.151138+00:00"
+    },
     {
       "hash": "2d3771b4ca17f980",
       "lang": "fr",
@@ -732,18 +744,6 @@
       "seo_title": "Walid Regragui nommé entraîneur du Stade rennais",
       "seo_description": "L'ancien sélectionneur du Maroc Walid Regragui est officiellement le nouvel entraîneur du Stade rennais. Tous les détails sur sa nomination.",
       "scraped_at": "2026-12-14T13:08:16.928554+00:00"
-    },
-    {
-      "hash": "811bdd68f9d71103",
-      "lang": "en",
-      "category": "world",
-      "title": "EU Imposes Sanctions on Iranian Cyber Unit for Supermarket Attacks",
-      "content_html": "<p>The European Union has enacted fresh sanctions against an Iranian military cyber division and its leadership, citing their involvement in cyberattacks targeting supermarkets.</p><p>These measures are directed at the electronic warfare branches of Iran’s paramilitary Revolutionary Guard, which are deemed to “constitute an external threat to the Union or its Member States,” as stated in a Monday declaration signed by Kaja Kallas, the EU’s foreign policy chief, during a gathering of foreign ministers from the 27-member bloc in Brussels.</p><p>“The unit has carried out extensive campaigns against industrial control systems for the purpose of sabotage, primarily targeting Israel and the United States, but also extending to France and other European nations,” the document detailing the new sanctions explained.</p><p>In October, hackers disabled refrigeration systems throughout Europe, forcing 700 supermarkets in France to cease operations. The EU noted that these “malicious cyber activities” in France impacted not only major retail chains like Carrefour, Monoprix, and Intermarché but also small hydroelectric facilities, leading to significant inventory loss, financial setbacks, and a minimum of 15 fires.</p><p>A French probe concluded in November that Iran was responsible for these incidents. Foreign Minister Jean-Noël Barrot characterized the supermarket hack as “the first large-scale cyberattack aimed at sabotage on French soil, and it represents a major threat to our national interests and the security of the French people,” pledging that the actions would face consequences.</p><p>The latest EU sanctions specifically name Revolutionary Guard commanders Hamid Reza Lashgarian, who leads the organization’s Electronic and Cyber Center; Mahdi Lashgarian, the director of the Shahid Kaveh cyberoffensive unit; and Reza Salarvand, the head of a tactical cyberunit known as Intelligence Group 13, which the EU identifies as being “tasked with identifying the targets for cyberattacks.”</p><p>Last week, U.K. Security Minister Dan Jarvis stated that Iranian state actors were likely responsible for a cyberattack on industrial devices globally, which resulted in the disruption of a British company. British media outlets reported in August that a small power plant had been forced to shut down during a cyberattack the previous month, though it remains uncertain if this was the specific incident to which Jarvis referred.</p><p>Hackers frequently view civilian infrastructure as “the soft underbelly” of national cybersecurity, according to Graham Taylor, director of defence strategy for Northern Europe at the cybersecurity firm OPSWAT and a 27-year veteran of the British military.</p><blockquote>“In grey zone conflict, attackers target the industrial sites and civilian services people rely on, not just militaries. Smaller operators are the soft underbelly, running decades-old OT systems often left on factory settings,” he stated. “That’s where a state actor looks for an easy way in.”</blockquote>",
-      "featured_image": "https://s.france24.com/media/display/0636c77c-dc5a-11f1-8ea2-695cb59fade5/w:1280/p:16x9/2026-11-02T120847Z-783564320-RC2NFOAQZL7Z-RTRMADP-3-EUROPE-CYBERATTACK.jpg",
-      "inline_images": [],
-      "seo_title": "EU Sanctions Iranian Cyber Unit Over Supermarket Attacks",
-      "seo_description": "The EU has sanctioned an Iranian Revolutionary Guard cyber unit following large-scale sabotage attacks on European supermarkets and industrial systems.",
-      "scraped_at": "2026-12-14T13:08:55.962316+00:00"
     }
   ]
 }
