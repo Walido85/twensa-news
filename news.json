@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-19T06:47:33.951534+00:00",
+  "updated_at": "2026-12-19T07:01:55.724726+00:00",
   "items": [
+    {
+      "hash": "3b2a283e1ff742ed",
+      "lang": "fr",
+      "category": "world",
+      "title": "Mobilisations en direct : renforcement sécuritaire majeur devant la crainte d'un nouveau 17 octobre",
+      "content_html": "<h2>Les enjeux de cette nouvelle journée de contestation :</h2><p>Bonjour à tous. Suivez avec nous le fil d'actualité consacré au dixième acte des rassemblements contre la vie chère sur l'ensemble du territoire français.</p>",
+      "featured_image": "https://s.france24.com/media/display/8cbe4a00-fb76-11f1-9384-216aed18483f/w:1280/p:16x9/AP26318505031789.jpg",
+      "inline_images": [],
+      "seo_title": "Mobilisations en direct : dispositif policier renforcé",
+      "seo_description": "Suivez en direct le dixième acte des manifestations contre la vie chère en France, sous haute surveillance policière face aux risques de débordements.",
+      "scraped_at": "2026-12-19T07:01:54.019104+00:00"
+    },
     {
       "hash": "fb05da9b46b8e0c9",
       "lang": "ar",
@@ -769,20 +781,6 @@
       "seo_title": "Salah Hamouri : enquête en France pour déportation",
       "seo_description": "Un juge d'instruction français enquête sur l'expulsion vers la France de l'avocat Salah Hamouri par Israël sous la qualification de crime de guerre.",
       "scraped_at": "2026-12-18T14:04:35.503463+00:00"
-    },
-    {
-      "hash": "430735930b09c8e8",
-      "lang": "en",
-      "category": "world",
-      "title": "Ukraine and Moldova Achieve Key Milestone in EU Accession Path",
-      "content_html": "<p>On Friday, the European Union officially opened the final segments of accession negotiations for both Ukraine and Moldova, marking a significant step toward their eventual membership in the bloc.</p><p>\"Ukraine has reached this landmark under the most difficult conditions imaginable, as Russia persists in its brutal and unlawful conflict,\" remarked Thomas Byrne, the European affairs minister for Ireland, which currently holds the EU's rotating presidency.</p><blockquote>\"While the path has been arduous, today's progress demonstrates that the enlargement mechanism is effective.\"</blockquote><p>EU representatives and Kyiv—which initiated its bid for membership shortly after the 2022 Russian invasion—had spent months aiming to open all negotiation areas before the year concluded.</p><p>Kyiv's advancement had previously faced delays due to objections from Hungary, alongside various concerns raised by Poland and Slovakia.</p><p>\"Today's resolution is a collective victory for both Ukraine and the European Union. This stance delivers a strong political signal. Ukraine's destiny lies within the European Union,\" stated Vsevolod Chentsov, Ukraine's Deputy Prime Minister.</p><p>The procedure for new nations to enter the EU involves rigorous negotiations and extensive reforms, a process that frequently spans many years.</p><p>Significant questions persist among member states regarding how a war-ravaged nation like Ukraine, with its massive agricultural industry, will eventually be integrated into the union.</p><p>Ultimately, the admission of Kyiv remains a political determination, with numerous opportunities throughout the process for individual EU capitals to stall progress.</p><figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/ea46a094-fa01-11f1-a41e-216aed18483f/w:1024/p:16x9/EN-20261217-100315-100558-CS.jpg\" alt=\"EU leaders agree Ukraine can take further step in membership bid\" /></figure><p>The negotiations are structured into dozens of chapters, which are subsequently organized into six distinct \"clusters.\"</p><p>With the developments on Friday, both Ukraine and Moldova have now formally initiated all six of these clusters.</p><p>The subsequent phase requires Brussels and the two nations to establish a series of interim benchmarks to outline future progress.</p><p>Marta Kos, the EU enlargement commissioner, expressed her intention to finalize these arrangements with Ukraine early next year.</p><blockquote>\"This is the stage where we define the ultimate outcome of the negotiations,\" Kos explained. \"Meeting these benchmarks will establish the foundation for us to begin concluding negotiating chapters by 2027.\"</blockquote><p>Kos emphasized that there would be \"no discounts for Ukraine\" regarding reform requirements, despite the country being in a state of war.</p><p>While she declined to provide a specific deadline for completing the negotiations, she noted she would be pleased if Kyiv could reach a stage \"very close\" to membership by the end of her term in 2029.</p><p>Regarding Moldova, Kos commended the nation's reform efforts and reaffirmed that it remains on schedule to join by 2028, describing the timeline as \"an ambitious but realistic objective.\"</p><p>\"What makes this accomplishment even more extraordinary is the environment in which your nation has implemented these reforms, with a war raging across your border and persistent efforts by Russia to destabilize your democracy,\" Kos added.</p><p>The small nation, which borders Ukraine and contains a pro-Russian breakaway territory, has long been split between pursuing closer ties with Brussels or maintaining historical relations with Moscow.</p><p>Since the beginning of the war in Ukraine, Moldova has encountered escalating security risks, with drones and missiles frequently crossing or entering its airspace.</p>",
-      "featured_image": "https://s.france24.com/media/display/88851c00-fae7-11f1-be3e-b345180e84f4/w:1280/p:16x9/AP26351339128750.jpg",
-      "inline_images": [
-        "https://s.france24.com/media/display/ea46a094-fa01-11f1-a41e-216aed18483f/w:1024/p:16x9/EN-20261217-100315-100558-CS.jpg"
-      ],
-      "seo_title": "Ukraine and Moldova Advance in EU Accession Negotiations",
-      "seo_description": "Ukraine and Moldova have reached a major milestone in their EU accession bids as the bloc opens all remaining negotiation chapters.",
-      "scraped_at": "2026-12-18T14:06:10.057202+00:00"
     }
   ]
 }
