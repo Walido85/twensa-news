@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-19T18:02:58.636063+00:00",
+  "updated_at": "2026-12-19T19:03:43.169116+00:00",
   "items": [
+    {
+      "hash": "2f286f6cec663586",
+      "lang": "ar",
+      "category": "tunisia",
+      "title": "استقالة مهدي ميلاد من خطة نائب رئيس النادي الإفريقي",
+      "content_html": "<p>صرّح مهدي ميلاد خلال مداخلة عبر الهاتف ضمن حصة \"سامدي سبور\"، بأن خطوة مغادرته للمنصب جاءت على خلفية تعرضه لإساءات وتجاوزات لفظية من جانب بعض الأنصار، مشدداً على أن هذه الممارسات تُعدّ \"مرفوضة\" كلياً بالنسبة له وتعتبر \"خطاً أحمر\"، فضلاً عن إشارته إلى مروره بظروف صحية صعبة.</p>",
+      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1797705849.webp",
+      "inline_images": [],
+      "seo_title": "استقالة مهدي ميلاد من نائب رئيس النادي الإفريقي",
+      "seo_description": "أعلن مهدي ميلاد عن استقالته من منصبه كنايب لرئيس النادي الإفريقي بسبب تعرضه للسب ووجود مشاكل صحية.",
+      "scraped_at": "2026-12-19T19:01:04.992044+00:00"
+    },
+    {
+      "hash": "404dbd0fe0796ade",
+      "lang": "ar",
+      "category": "sports",
+      "title": "دوري أبطال إفريقيا: خسارة النادي الإفريقي أمام مولودية الجزائر في رادس",
+      "content_html": "<p>تعرض النادي الإفريقي للهزيمة على ميدانه أمام ضيفه مولودية الجزائر بهدف لصفر (1-0)، في المقابلة التي جمعت بين الطرفين مساء السبت على أرضية ملعب حمادي العقربي برادس، لحساب منافسات الجولة الثالثة من دور المجموعات لمسابقة دوري أبطال إفريقيا.</p><p>وسجل اللاعب زكرياء نعيجي هدف المواجهة الوحيد في الدقيقة 54، مانحًا الفريق الجزائري ثلاث نقاط بالغة الأهمية خارج قواعده.</p><p>وعلى ضوء هذه النتيجة، ارتقى مولودية الجزائر برصيده إلى 6 نقاط، في حين تجمد رصيد النادي الإفريقي عند حاجز 3 نقاط في المجموعة الثانية، والتي يعتلي صدارتها الزمالك المصري برصيد 9 نقاط، بعد انتصاره اليوم على يانغ أفريكانز التنزاني متذيل الترتيب بصفر نقطة.</p>",
+      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1797704308.webp",
+      "inline_images": [],
+      "seo_title": "خسارة النادي الإفريقي أمام مولودية الجزائر برادس",
+      "seo_description": "انقاد النادي الإفريقي للهزيمة بهدف دون رد أمام مولودية الجزائر في الجولة الثالثة من مجموعات دوري أبطال إفريقيا، على أرضية ملعب حمادي العقربي برادس.",
+      "scraped_at": "2026-12-19T19:03:11.146526+00:00"
+    },
+    {
+      "hash": "a6ce032f2f035c29",
+      "lang": "ar",
+      "category": "sports",
+      "title": "دوري أبطال إفريقيا: الزمالك يهزم يونغ أفريكانز ويعزز صدارته بثلاثية",
+      "content_html": "<p>حقق نادي الزمالك المصري انتصارا ثمينا على حساب ضيفه يونغ أفريكانز التنزاني بثلاثة أهداف مقابل هدف، وذلك في المواجهة التي جرت أحداثها مساء السبت على أرضية استاد القاهرة الدولي، في إطار فعاليات الجولة الثالثة من دور المجموعات لبطولة دوري أبطال إفريقيا.</p><p>وعقب هذا الفوز الثمين، نجح الفريق الأبيض في تعزيز مكانته على قمة ترتيب المجموعة الثانية، جامعاً العلامة الكاملة برصيد تسع نقاط حصيلة تفوقه في مبارياته الثلاث الأولى.</p>",
+      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1797703815.webp",
+      "inline_images": [],
+      "seo_title": "الزمالك يفوز على يونغ أفريكانز ويعزز صدارة مجموعته",
+      "seo_description": "حقق الزمالك المصري فوزه الثالث تواليا في دوري أبطال إفريقيا بفوزه على يونغ أفريكانز التنزاني 3-1 ليحافظ على صدارة مجموعته بالعلامة الكاملة.",
+      "scraped_at": "2026-12-19T19:03:27.968888+00:00"
+    },
+    {
+      "hash": "b90838a5b84217a8",
+      "lang": "fr",
+      "category": "world",
+      "title": "Top 14 : Lyon remonte sur le podium, Vannes repassé lanterne rouge",
+      "content_html": "<p>Cette douzième manche du championnat s'achèvera avec le retour au Stade de France samedi dès 21h00 du traditionnel Classique opposant le Stade français à Toulouse, puis par la confrontation entre la Section paloise et la formation bordelaise, double tenante du titre européen, programmée dimanche soir en Gironde au Stade Atlantique (21h05).</p><h2>Le LOU à la fête pour ses 130 ans</h2><p>En attendant ces affiches, c’est le club de Lyon qui a réalisé la meilleure opération en début d’après-midi en dominant nettement le RCT sur le score de 28 à 15. En décrochant leur cinquième succès lors de leurs six dernières sorties, précisément le jour de l’anniversaire des 130 ans de l’institution, les hommes dirigés par Karim Ghezal ont prouvé qu'ils compteraient bien cette saison, après avoir achevé les trois exercices précédents au onzième rang.</p><figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/92479390-fbdb-11f1-9ae9-b345180e84f4/w:980/20c9b21ecc2f4133142debe10e198c358a03b572.jpg\" alt=\"Le Bayonnais Tom Spring lors de la victoire contre Perpignan, le 19 décembre 2026 au Stade Jean-Dauger de Bayonne\" /></figure><p>Portés par un excellent Baptiste Couilloud, qui a initié le troisième essai des siens conclu par l'ailier Ethan Dumortier grâce à une magnifique passe au pied, les joueurs lyonnais totalisent 36 points et s’emparent provisoirement de la troisième marche du podium, à seulement une longueur des Palois et des Toulousains.</p><p>Les Varois, qui rentrent bredouilles sans le moindre point récolté, conservent toutefois leur place dans le top 6. Ils pourront nourrir de grands regrets concernant deux énormes occasions gaspillées en route : d'abord par Rayan Rebbadj, coupable d'avoir omis d'aplatir dans l'en-but rhodanien à la suite d'un raté de Gabin Lorre dès la 18e minute, puis à la 78e minute avec cet en-avant évitable commis par Mercer lors de l'action de l'essai de Dréan, le troisième ligne anglais ayant choisi de tenter une passe après contact face à Dumortier au lieu d'opter pour un cadrage classique.</p><p>Grâce à ce succès probant, les Lyonnais sont passés devant les Montpelliérains, finalistes en 2026, qui demeurent quatrièmes à la suite de leur revers concédé à Clermont (20-16). Disposant pourtant de la meilleure défense de l'élite, le MHR a fini par céder face aux assauts répétés des Jaunards, échouant à empocher une troisième victoire consécutive dans l'enceinte de Michelin, face à des Clermontois pourtant privés de leur maître à jouer néo-zélandais, Harry Plummer.</p><h2>Perpignan encaisse un sixième revers d'affilée</h2><p>Dans le bas du tableau, l'évènement marquant de la journée demeure le succès acquis par la lanterne rouge, le Castres Olympique, sur la pelouse de La Rochelle (25-12), après avoir pourtant fait la course en tête sur un score fleuve de 25 à 0. Le CO, qui grimpe au douzième rang et poursuit sa série d'invincibilité sur la pelouse de Deflandre étirée sur quatre saisons, a confirmé que le climat rochelais lui réussissait à merveille.</p><p>Cette victoire surprise replonge directement le RC Vannes à la dernière place du classement, position qu’il venait tout juste de céder aux Castrais lors de la semaine précédente. Dompté 44-34 par le Racing 92 à la Plénitude Arena, le promu breton a pourtant tenu tête très longtemps aux Ciel et Blanc, avec un total de cinq essais inscrits de part et d'autre, menant même de justesse à la pause sur la marque de 29 à 27.</p><p>C’est finalement l'indiscipline des visiteurs ainsi que la précision au pied d'Antoine Gibert qui ont fait basculer la rencontre, l'ouvreur du Racing s'illustrant avec un total personnel de 24 points inscrits, dont une réalisation personnelle.</p><p>La seule maigre consolation pour le groupe entraîné par Jean-Noël Spitzer réside dans la défaite monumentale essuyée par l'Usap sur le terrain de Bayonne (68-27). Les Catalans se retrouvent ainsi à égalité parfaite avec 16 points au compteur par rapport aux Vannetais, qu’ils devancent uniquement grâce à leur succès acquis lors de leur explication directe à Perpignan lors de la sixième journée.</p><p>L'Aviron, qui traversait une période délicate avec un seul succès en cinq rencontres, s'est largement rassuré en aplatissant dix essais, dont un triplé signé par son ailier Tom Spring. Les Bayonnais occupent désormais la septième position, à un petit point du top 6.</p><p>Désormais installés en position de barragistes et affichant la défense la plus perméable du championnat, les Perpignanais traversent une zone de turbulences marquée par une terrible série de six défaites consécutives.</p>",
+      "featured_image": "https://s.france24.com/media/display/92a78a2a-fbdb-11f1-b8b3-b345180e84f4/w:1280/p:16x9/d745f5eaa41f981fcb464aca14c4bc280187f64d.jpg",
+      "inline_images": [
+        "https://s.france24.com/media/display/92479390-fbdb-11f1-9ae9-b345180e84f4/w:980/20c9b21ecc2f4133142debe10e198c358a03b572.jpg"
+      ],
+      "seo_title": "Top 14 : Lyon sur le podium, Vannes lanterne rouge",
+      "seo_description": "Revivez les temps forts de la 12e journée du Top 14 : la belle opération de Lyon sur le podium, la chute de Vannes et tous les résultats.",
+      "scraped_at": "2026-12-19T19:03:39.434532+00:00"
+    },
     {
       "hash": "55716e336ba6029c",
       "lang": "ar",
@@ -735,56 +785,6 @@
       "seo_title": "إيران تستورد الذهب بمليارات الدولارات لتجاوز العقوبات الأمريكية",
       "seo_description": "تفاصيل استيراد إيران لـ65 طناً من الذهب بقيمة تتجاوز 5.8 مليار دولار لمواجهة الحصار والعقوبات الأمريكية وسط تطورات النزاع العسكري.",
       "scraped_at": "2026-12-19T00:01:52.541576+00:00"
-    },
-    {
-      "hash": "1ae89e3b7311a1d1",
-      "lang": "fr",
-      "category": "world",
-      "title": "Euro de handball : l'équipe de France domine la Norvège et file en finale",
-      "content_html": "<p>Après l'édition 2020 disputée au Danemark, et surtout celle de 2018 organisée en France où elles avaient soulevé leur unique couronne continentale, les partenaires d'une étincelante Grâce Zaadi ont accompli une prestation mémorable jalonnée de multiples rebondissements.</p>\n<p>Elles ont en effet éliminé de leur route les reines incontestées de la discipline, qui cumulent les statuts de triples championnes d’Europe en titre, de championnes du monde et de championnes olympiques. Rien que cela !</p>\n<p>\"On a montré qu'on savait jouer au hand, on a montré aux Norvégiennes que leur concurrente aujourd'hui n'est pas que l'Allemagne, on est encore dans le +game+, on est là pour les embêter longtemps\", a déclaré Hatadou Sako en zone mixte.</p>\n<p>Les handballeuses tricolores, qui n’avaient plus atteint le stade ultime d'une compétition internationale depuis les Jeux olympiques de Paris 2024, croiseront le fer ce dimanche avec les Allemandes. Cette qualification s'est dessinée après un ultime coup franc de la Norvégienne Henny Reistad, magistralement repoussé par le mur défensif français et Sako, avant que ne jaillissent les larmes de joie.</p>\n<p>\"Elles ont refusé de perdre, elles ont été grandes, dit simplement Sébastien Gardillou. On avait atteint six demi-finales depuis 2016, mais seulement deux fois la finale. On voulait rééquilibrer les statistiques\".</p>\n<p>Accusant un retard de deux unités (28-26) à seulement une minute et trente secondes du terme du temps réglementaire, les Bleues ont balayé le spectre de l'élimination d'un revers de main. Laura Schneider a d'abord permis au clan tricolore de rester au contact, avant que Lucie Granier, avec rage, n'arrache la prolongation au buzzer au terme d'une soirée aussi intense qu'inoubliable.</p>\n<p>\"C'était un 6 contre 5, je me suis dit +prépare-toi+. Puis après, je me suis dit que c'était comme d'hab\", raconte Lucie Granier \"je ne sais pas si c'est le sommet de ma carrière mais en tout cas je suis trop contente\".</p>\n<p>Toujours en course, elles ont alors reproduit ce qu'elles étaient parvenues à faire durant une grande partie de la partie : prendre les devants. À deux reprises, Sarah Bouktit a trompé la portière adverse pour redonner deux longueurs d'avance aux siennes (30-28).</p>\n<p>Par la suite, les Françaises se sont montrées intraitables sur le plan défensif, un secteur fort sur lequel elles ont pleinement pu s'appuyer pour faire vaciller les \"Norge\", dont le dernier revers datait du 25 juillet 2024 face à la Suède lors du tournoi olympique (32-28).</p>\n<p>Et que dire de cette tentative monumentale signée Méline Nocandy à la 68e minute pour faire basculer la Spodek Arena et sceller cet exploit retentissant ?</p>\n<h2>Zaadi en grande capitaine</h2>\n<p>Prêtes à aller au combat, ainsi que l'avait prévenu la veille Oriane Ondono, les vice-championnes olympiques ont immédiatement répondu aux attentes de l'événement.</p>\n<p>Elles auraient même pu nourrir des regrets en ne parvenant pas à conserver leur matelas de deux buts (14-12) ou en manquant l'occasion de creuser l'écart juste avant la pause.</p>\n<figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/561f24e4-fb2e-11f1-95e3-c96e65c7c051/w:980/fc38eea9b84200d543b91453077914ac3429bc05.jpg\" alt=\"Lucie Granier (C) lève les bras de joie pendant la demi-finale de l'Euro contre la Norvège, le 18 décembre 2026 à Katowice (Pologne)\" /></figure>\n<p>Néanmoins, affichant un visage plus tranchant que lors de leurs sorties précédentes, les Tricolores ont su employer les bons remèdes pour perturber la machine norvégienne : féroces en défense, elles ont également su répondre présentes sur le plan offensif.</p>\n<p>\"On a des +meufs+ vives, qui jouent vite, des filles intelligentes, rigoureuses, on n'a pas lâché\", a souligné avec fierté Hatadou Sako, l'une des figures majeures de la soirée aux côtés de Laura Glauser, auteurs combinées de 13 arrêts.</p>\n<p>Dès la 18e minute, les Bleues s'étaient déjà détachées avec trois longueurs d'avance (11-8), sous l'impulsion de Tamara Horacek et Clarisse Mairot, combatives à la récupération, avant que Grâce Zaadi ne conclue l'action avec sang-froid.</p>\n<p>Au retour des vestiaires, peu avant la 40e minute, Granier (5/5) s'illustrait déjà en signant deux réalisations consécutives, dont une superbe contre-attaque consécutive à un ballon subtilisé par la Messine elle-même. Léna Grandveau ne s'est pas fait prier non plus pour offrir un nouveau bol d'air à sa formation.</p>\n<p>Alors que les Françaises retrouvaient leur rendement optimal, les Norvégiennes multipliaient les pertes de balle et voyaient leurs certitudes s'effriter.</p>\n<p>Évidemment, les triples tenantes du titre n'ont pas abdiqué si facilement, recollant à nouveau au score malgré une arrière-garde tricolore hermétique et une Grâce Zaadi (6/8) flamboyante dans le money-time.</p>\n<p>Le tir manqué par Oriane Ondono, immédiatement suivi du 27e but norvégien signé Henny Reistad (13/21), aurait bien pu inverser le cours de l'histoire. Mais les Françaises ont catégoriquement refusé de s'incliner.</p>",
-      "featured_image": "https://s.france24.com/media/display/56c4f766-fb2e-11f1-9504-c96e65c7c051/w:1280/p:16x9/d3b9841222abeb4b9adfc71c572478882d43300d.jpg",
-      "inline_images": [
-        "https://s.france24.com/media/display/561f24e4-fb2e-11f1-95e3-c96e65c7c051/w:980/fc38eea9b84200d543b91453077914ac3429bc05.jpg"
-      ],
-      "seo_title": "Handball : La France bat la Norvège et accède à la finale",
-      "seo_description": "Revivez la qualification héroïque des handballeuses françaises pour la finale de l'Euro après un match d'anthologie face à la Norvège.",
-      "scraped_at": "2026-12-19T00:02:14.942585+00:00"
-    },
-    {
-      "hash": "2d97e20aceda23e3",
-      "lang": "ar",
-      "category": "tunisia",
-      "title": "توقعات الحالة الجوية ليوم السبت 19 ديسمبر 2026",
-      "content_html": "<p>تشير التوقعات الجوية إلى أن الأجواء ستكون مغيمة جزئياً في معظم المناطق يوم السبت الموافق لـ 19 ديسمبر 2026.</p><p>وفيما يخص درجات الحرارة، فمن المنتظر أن تتراوح القصوى منها ما بين 18 و22 درجة، بينما ستنخفض لتصل إلى قرابة 16 درجة في المرتفعات الغربية للبلاد.</p><p>أما بالنسبة لحركة الرياح، فستهب من القطاع الجنوبي، حيث تكون قوية نسبياً إلى قوية محلياً بالقرب من السواحل، في حين تتراوح بين الضعيفة والمعتدلة في المناطق الداخلية، بينما سيكون البحر مضطرباً إلى شديد الاضطراب في بعض الأحيان على مستوى السواحل الشرقية.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1797623819.webp",
-      "inline_images": [],
-      "seo_title": "حالة الطقس في تونس يوم السبت 19 ديسمبر 2026",
-      "seo_description": "تعرف على تفاصيل حالة الطقس المتوقعة ليوم السبت 19 ديسمبر 2026، بما في ذلك درجات الحرارة وحالة الرياح والبحر في مختلف المناطق.",
-      "scraped_at": "2026-12-18T23:01:40.550374+00:00"
-    },
-    {
-      "hash": "145d986b146fbf9f",
-      "lang": "ar",
-      "category": "world",
-      "title": "ماكرون يؤكد مواصلة فرنسا التزامها بالدفاع عن سيادة لبنان",
-      "content_html": "<p>أكد الرئيس الفرنسي إيمانويل ماكرون، الجمعة، استمرار بلاده في حماية وصون سيادة لبنان، عقب صدور قرار عن مجلس الأمن الدولي يمنح قوة الأمم المتحدة المؤقتة (يونيفيل) إمكانية تنفيذ عدد من المهام خلال عام 2027، بعد انقضاء ولايتها المحددة في 31 ديسمبر 2026.</p><p>وأوضح ماكرون، عبر منشور على منصة \"إكس\" أثنى فيه على هذا القرار، قائلاً: \"ستبقى فرنسا على العهد في الدفاع عن لبنان ذي سيادة، والعمل على بناء مستقبل يسوده السلام والأمن في المنطقة بأسرها\".</p><p>وبحسب ما أشار إليه الرئيس الفرنسي، فإن هذا القرار سيمكّن القوة الأممية من \"مواصلة الاضطلاع بمهمات أساسية لصالح لبنان واللبنانيين خلال هذه المرحلة المفصلية، والتمهيد لمستقبل الانخراط الدولي في البلاد\".</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1797626080.webp",
-      "inline_images": [],
-      "seo_title": "ماكرون يؤكد التزام فرنسا بالدفاع عن سيادة لبنان",
-      "seo_description": "الرئيس الفرنسي إيمانويل ماكرون يرحب بقرار مجلس الأمن الدولي ويؤكد استمرار دعم بلاده لسيادة لبنان واستقراره بعد تمديد مهام اليونيفيل.",
-      "scraped_at": "2026-12-18T23:02:26.344806+00:00"
-    },
-    {
-      "hash": "58230c8f50e7cd98",
-      "lang": "ar",
-      "category": "world",
-      "title": "إجراءات عقابية أمريكية جديدة تستهدف قطاع الطاقة الإيراني",
-      "content_html": "<p>أعلنت وزارة الخارجية الأمريكية، اليوم الجمعة 18 ديسمبر 2026، عن حزمة عقوبات جديدة ترتبط بإيران، بحيث تتركز بشكل مباشر على قطاعي النفط والبتروكيماويات وعمليات تجارتهما.</p><p>وشملت التدابير الجديدة التي أقرها الوزير فرض عقوبات محددة طالت وسيطاً جمركياً ووكيلاً للشحن البحري، فضلاً عن شركتين متخصصتين في إدارة السفن وثلاثة أشخاص آخرين، وذلك لمساهمتهم في تسهيل تسويق وبيع المنتجات النفطية الإيرانية. كما امتدت هذه العقوبات لتشمل عدة كيانات تجارية متواجدة في كل من الهند وباكستان وتركيا.</p><p>وأوضحت الوزارة في سياق متصل أن الغاية الأساسية من هذه العقوبات تتمثل في حرمان السلطات في طهران من العوائد المالية الناتجة عن تلك الأنشطة التجارية.</p><p>وفي نفس السياق، جرى إقرار عقوبات إضافية استهدفت ثمانية كيانات وفرد آخر، على خلفية تورطهم المباشر في تعاملات تخص منتجات نفطية وبتروكيماوية ذات أصل إيراني.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1797614243.webp",
-      "inline_images": [],
-      "seo_title": "عقوبات أمريكية جديدة تستهدف تجارة النفط والبتروكيماويات الإيرانية",
-      "seo_description": "الولايات المتحدة تفرض عقوبات جديدة تتعلق بإيران تستهدف تجارة المواد النفطية والبتروكيماويات وشركات وأفراد في عدة دول.",
-      "scraped_at": "2026-12-18T23:03:36.779213+00:00"
     }
   ]
 }
