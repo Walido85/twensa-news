@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-19T23:23:11.595882+00:00",
+  "updated_at": "2026-12-20T00:01:21.736261+00:00",
   "items": [
+    {
+      "hash": "f3f81232132fbc77",
+      "lang": "fr",
+      "category": "world",
+      "title": "Tennis : Stan Wawrinka fait ses adieux lors d'une dernière soirée émouvante",
+      "content_html": "<p>L'athlète helvétique, âgé de 41 ans, avait invité son public, ses anciens rivaux et ses proches pour une cérémonie baptisée \"Un dernier revers\", en clin d'œil à son fameux revers à une main, salué comme l'un des plus magnifiques du circuit et qui a émerveillé les amateurs durant ses 24 années d'activité.</p><p>Vainqueur à trois reprises en tournoi du Grand Chelem (Open d’Australie 2014, Roland Garros 2015, US Open 2016), le joueur a aussi décroché la médaille d'or olympique en double aux côtés de Federer à Pékin en 2008 ainsi que la Coupe Davis en 2014. Son palmarès affiche 16 trophées en simple sur le circuit ATP.</p><p>Il demeure l'un des trois seuls concurrents à avoir triomphé de Roger Federer, Novak Djokovic, Andy Murray et Rafael Nadal en Grand Chelem. \"J’ai vraiment pris beaucoup de plaisir à affronter les quatre grandes légendes de notre sport\", a déclaré le tennisman.</p><figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/e295a0c0-fbff-11f1-b8ea-b345180e84f4/w:980/da3de4ff4deaab0283545b033fa0882b49769104.jpg\" alt=\"Roger Federer salue Stan Wawrinka lors du jubilé de ce dernier, le 19 décembre 2026 à Genève\" /></figure><p>En début de soirée, Wawrinka a fait son apparition dans l'enceinte du Palexpo à Genève sous les yeux de 10.000 spectateurs. Sur une surface immaculée aux tracés rouges, aux couleurs de sa nation, le champion helvétique a d'abord dominé Gaël Monfils dans une première confrontation, avant de reformer le duo sacré aux Jeux olympiques avec Roger Federer pour battre la paire Monfils-Murray sur un ultime revers gagnant.</p><p>Avant cet événement, Wawrinka avait confié que sa ultime saison en tant que professionnel s'était avérée \"particulièrement éprouvante\" sur les plans physique et psychologique, exprimant le souhait de quitter la scène sur une note plus festive et détendue, entouré de quelques vieux camarades.</p><p>Concernant le futur, le sportif a fait savoir qu'il prévoyait de s'écarter des courts pendant plusieurs mois afin de récupérer et de souffler. \"Je veux me détendre un peu. Je veux prendre du recul par rapport à ce que j’ai fait pendant 25 ans : l’intensité des déplacements, les sacrifices, la discipline nécessaire pour rester au plus haut niveau pendant si longtemps. J’ai besoin d'un peu de temps pour moi et ma famille.\"</p><p>\"J’ai beaucoup d’idées, de projets, de rêves\", a t-il toutefois assuré.</p>",
+      "featured_image": "https://s.france24.com/media/display/e2ea31b2-fbff-11f1-b59c-b345180e84f4/w:1280/p:16x9/87cdd5f89f294119325448b5016b16b8879b135d.jpg",
+      "inline_images": [
+        "https://s.france24.com/media/display/e295a0c0-fbff-11f1-b8ea-b345180e84f4/w:980/da3de4ff4deaab0283545b033fa0882b49769104.jpg"
+      ],
+      "seo_title": "Tennis : les adieux émouvants de Wawrinka à Genève",
+      "seo_description": "À 41 ans, Stan Wawrinka a fait ses adieux au tennis lors d'une soirée de gala à Genève, entouré de légendes de la discipline.",
+      "scraped_at": "2026-12-20T00:01:18.077530+00:00"
+    },
     {
       "hash": "ee216f5ee3deeb3f",
       "lang": "fr",
@@ -761,18 +775,6 @@
       "seo_title": "تطاوين: 400 حصة دعم مجانية لتلاميذ البكالوريا بعطلة الشتاء",
       "seo_description": "تعرف على تفاصيل برنامج حصص الدعم المجانية لتلاميذ البكالوريا بولاية تطاوين خلال عطلة الشتاء ودوره في تحسين النتائج المدرسية.",
       "scraped_at": "2026-12-19T09:03:20.703382+00:00"
-    },
-    {
-      "hash": "03f8773526a486c7",
-      "lang": "ar",
-      "category": "world",
-      "title": "شهيدان وإصابات في قصف للاحتلال استهدف مخيّم المغازي بالتزامن مع قصف البريج وخان يونس",
-      "content_html": "<p>سقط شهيدان وأُصيب عدد من المواطنين بجروح، اليوم السبت 19 ديسمبر 2026، إثر غارة جوية شنّتها طائرات الاحتلال الإسرائيلي على منزل في مخيم المغازي الواقع وسط قطاع غزة.</p><p>وأفادت مصادر طبية فلسطينية بأن الضحيتين ارتقيا جراء استهداف الاحتلال لمنزل يعود إلى عائلة أبو شوارب، مما تسبب كذلك في اندلاع النيران بالمكان.</p><p>وعلى صعيد متصل، استهدفت مدفعية جيش الاحتلال الأطراف الشمالية لمخيم البريج وسط القطاع، وترافق ذلك مع إطلاق نار مكثف وعشوائي في المنطقة.</p><p>وفي جنوب القطاع، فتحت دبابات الاحتلال نيران أسلحتها الرشاشة بكثافة باتجاه المناطق الشرقية لمدينة حمد السكنية الواقعة شمال غرب خان يونس.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1797669358.webp",
-      "inline_images": [],
-      "seo_title": "شهيدان وإصابات في قصف الاحتلال على المغازي وخان يونس",
-      "seo_description": "استشهاد فلسطينيين وإصابة آخرين إثر قصف إسرائيلي استهدف منزلاً بمخيم المغازي، تزامناً مع قصف مدفعي لمخيم البريج وخان يونس في قطاع غزة.",
-      "scraped_at": "2026-12-19T09:05:13.935580+00:00"
     }
   ]
 }
