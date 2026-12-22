@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-22T00:57:44.037424+00:00",
+  "updated_at": "2026-12-22T01:01:20.137195+00:00",
   "items": [
+    {
+      "hash": "5082553e6d49acc7",
+      "lang": "fr",
+      "category": "world",
+      "title": "Australie : alerte sur une nouvelle vague de cyberattaques",
+      "content_html": "<p>Le ministre australien de l'Intérieur, Tony Burke, a lancé une mise en garde ce mardi 22 décembre concernant l'imminence probable d'une seconde vague de cyberattaques, alors que son propre département ministériel ainsi que de nombreuses entreprises locales ont déjà été visés.</p><p>\"L'une des répercussions du vol de données actuellement orchestré à l'échelle mondiale par ces réseaux criminels sera une multiplication des tentatives de duperie envers la population\", a-t-il expliqué lors d'une intervention sur la chaîne de télévision publique ABC. Il a précisé que \"la vague actuelle fournit les outils nécessaires à la suivante pour frapper\".</p><p>Dimanche, le ministère de l'Intérieur, sous la responsabilité de Tony Burke — une structure étendue gérant aussi bien la sécurité des frontières que les dossiers de citoyenneté et de visa — a confirmé l'ouverture d'une enquête sur un \"cyberincident\". Les autorités ont toutefois précisé que les impacts de cet événement restaient contenus.</p><p>Au cours des dernières semaines, l'Australie a subi plusieurs offensives cybernétiques, entraînant l'interruption de services bancaires, le vol d'informations sensibles et des intrusions au sein de systèmes d'organismes publics.</p><h2>Des voix générées par l'IA très convaincantes</h2><p>D'après un recensement effectué par la société de cybersécurité australienne IronSights, plus de 90 entités ont été impactées par des cyberincidents durant le mois de décembre. Parmi les organisations touchées, on retrouve notamment la clinique de fertilité Monash IVF, la National Australia Bank, le groupe de distribution Woolworth ainsi que l'enseigne de bricolage Bunnings.</p><p>Tony Burke estime que les données subtilisées lors de ces intrusions pourraient faciliter une nouvelle phase d'attaques. \"Pour préparer la suite d'une cyberattaque, on emploie généralement des méthodes autrefois humaines, mais qui utilisent désormais des voix générées par l'IA d'un réalisme frappant\", a-t-il insisté.</p><p>\"Ils se font passer pour le support technique durant la période estivale, multiplient les appels sur plusieurs semaines pour instaurer une relation de confiance, puis transmettent un fichier que la victime pense devoir installer sans délai, et c'est précisément là que survient la fuite de données la plus critique.\"</p><p>Le ministre a prévenu que les citoyens australiens pourraient \"recevoir des appels où ils dialogueront en réalité avec un agent conversationnel piloté par un gang criminel cherchant à initier une nouvelle cyberattaque\".</p><figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/4cc775d8-fd8e-11f1-9e41-93f4f5b28d02/w:980/5e390eaf532d70d6949639590890d7c7469a5dec.jpg\" alt=\"Un avis avertit la clientèle de perturbations dues à une cyberattaque dans un rayon dégarni d'un supermarché Woolworths à Sydney, en Australie, le 16 décembre 2026\" /></figure><p>Woolworths, leader de la grande distribution en Australie, évalue ses pertes à plus de 100 millions de dollars américains suite aux perturbations de ses services en ligne causées par les pirates. L'enseigne a indiqué que ses activités de vente en ligne ne reprendraient pas avant 2027, sans fournir davantage de détails.</p><p>Les autorités ont exhorté la population à ne pas céder à la panique en effectuant des achats compulsifs. Le Premier ministre Anthony Albanese doit diriger ce mardi une réunion de crise réunissant les dirigeants des États et territoires australiens afin d'aborder cette recrudescence de la cybercriminalité.</p>",
+      "featured_image": "https://s.france24.com/media/display/4d9314fe-fd8e-11f1-b25c-93f4f5b28d02/w:1280/p:16x9/bd20aac88124514b632988439a13f6daac463bcf.jpg",
+      "inline_images": [
+        "https://s.france24.com/media/display/4cc775d8-fd8e-11f1-9e41-93f4f5b28d02/w:980/5e390eaf532d70d6949639590890d7c7469a5dec.jpg"
+      ],
+      "seo_title": "Australie : alerte sur une nouvelle vague de cyberattaques",
+      "seo_description": "Le gouvernement australien met en garde contre une nouvelle vague de cyberattaques utilisant l'IA après une série d'incidents visant des entreprises.",
+      "scraped_at": "2026-12-22T01:01:17.661043+00:00"
+    },
     {
       "hash": "1b8a37e4df8e964f",
       "lang": "fr",
@@ -755,18 +769,6 @@
       "seo_title": "انطلاق أشغال جهر سد الأخماس بسليانة الجنوبية فيفري القادم",
       "seo_description": "تعرف على تفاصيل انطلاق أشغال جهر سد الأخماس بسليانة الجنوبية بداية من فيفري القادم بهدف تحسين استغلال الموارد المائية ودعم النشاط الفلاحي.",
       "scraped_at": "2026-12-21T12:02:24.095316+00:00"
-    },
-    {
-      "hash": "7a11f12729afb512",
-      "lang": "ar",
-      "category": "sports",
-      "title": "تفاصيل حادث حافلة مشجعي مولدية الجزائر وتوفير وسائل نقل بديلة",
-      "content_html": "<p>وفي سياق متصل، جرى توزيع 30 شخصاً آخرين على المؤسسات الاستشفائية لتلقي العلاج اللازم.</p><p>وعقب تعرض حافلة كانت تقل 63 مناصراً لنادي مولدية الجزائر في طريق عودتهم من تونس نحو أرض الوطن إلى حادث انقلاب على مستوى الطريق الرابطة بين معتمديتي بوسالم وفرنانة وتحديداً بمنطقة بوهرتمة ليلة الأحد، أسفر الحادث عن وفاة شاب من أحباء الفريق وإصابة 30 آخرين بتفاوت في خطورة جروحهم.</p><p>وفور تدخل وحدات الحماية المدنية وأعوان الإسعاف والحرس الوطني، تم توزيع المصابين الثلاثين على المستشفيين المحليين بكل من فرنانة وبوسالم إضافة إلى المستشفى الجهوي بجندوبة، حيث خضع المصابون للإسعافات الضرورية، مع الاحتفاظ بثلاثة منهم تحت المراقبة الطبية، وقد أكدت مصادر طبية أن حالتهم مستقرة تماماً.</p><p>وعلى خط متوازي، تم توفير حافلة تابعة للشركة الجهوية للنقل بجندوبة أمنت نقل 34 مناصراً لفريق مولودية الجزائر انطلاقاً من مدينة فرنانة وصولاً إلى المعبر الحدودي ببوش.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1797851770.webp",
-      "inline_images": [],
-      "seo_title": "حادث حافلة مشجعي مولدية الجزائر في تونس وتفاصيل الإسعافات",
-      "seo_description": "تفاصيل حادث انقلاب حافلة أنصار مولدية الجزائر في تونس، توزيع المصابين على المستشفيات وتوفير حافلة لنقل البقية نحو المعبر الحدودي.",
-      "scraped_at": "2026-12-21T12:03:33.192471+00:00"
     }
   ]
 }
