@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-12-23T08:02:52.287035+00:00",
+  "updated_at": "2026-12-23T09:04:10.561395+00:00",
   "items": [
+    {
+      "hash": "04c77264ed51f957",
+      "lang": "ar",
+      "category": "world",
+      "title": "انحراف قطار عن مساره في طوكيو خلال ساعة الذروة",
+      "content_html": "<p>كشفت السلطات اليابانية، اليوم الأربعاء 23 ديسمبر 2026، عن تعرض 5 أشخاص للإصابة نتيجة انحراف قطار عن مساره في العاصمة طوكيو تزامناً مع ساعة الذروة الصباحية، وذلك في واقعة نادرة داخل البلد الذي يشتهر بموثوقية شبكة سككه الحديدية.</p><p>وأوضح المتحدث باسم الحكومة، مينورو كيهارا، في تصريح صحفي أن الجهات المعنية تلقت بلاغاً بتسجيل 5 إصابات، لافتاً إلى أنه تم إجلاء جميع المسافرين إلى موقع آمن، مع الشروع في تحقيق لتحديد ملابسات الحادث وأسبابه.</p><p>وبحسب ما أفادت به شركة «كيسي» للسكك الحديدية الكهربائية، فقد جدت الحادثة في المقطع الفاصل بين محطتي «أوشياجي» و«كيسي-ياهيرو» شرقي العاصمة طوكيو.</p><p>وبيّنت مشاهد تلفزيونية عرضتها هيئة الإذاعة العامة «إن إتش كيه» قطاراً باللون الأحمر وقد انحرف عن سكته، في وقت تولى فيه عناصر الإطفاء مساعدة الركاب على النزول من العربات.</p><p>وقد أدى هذا الحادث إلى توقف وتأخير جزء من حركة سير القطارات، مما أثر على الخط الذي يربط بين محطتي «كيسي-أوينو» و«كيسي-ناريتا» والمؤدي نحو مطار ناريتا الدولي.</p>",
+      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798007736.webp",
+      "inline_images": [],
+      "seo_title": "طوكيو: انحراف قطار عن مساره وإصابة 5 أشخاص",
+      "seo_description": "أعلنت السلطات اليابانية إصابة 5 أشخاص إثر انحراف قطار عن مساره في طوكيو خلال ساعة الذروة، مما تسبب في تعليق جزئي لحركة القطارات نحو مطار ناريتا.",
+      "scraped_at": "2026-12-23T09:01:19.046293+00:00"
+    },
+    {
+      "hash": "7203774990bed6bd",
+      "lang": "ar",
+      "category": "tunisia",
+      "title": "حالة الطقس: سحب كثيفة وهطول أمطار متفرقة في أغلب الجهات",
+      "content_html": "<p>تشير توقعات الطقس لنهار اليوم الأربعاء إلى أن السماء ستكون مغطاة بسحب تتكاثف تدريجياً، مع نزول أمطار متفرقة تشمل أغلب الجهات، على أن تكون هذه الأمطار مؤقتاً رعدية وغزيرة في مناطق الجنوب والمناطق الساحلية للشمال والوسط.</p><p>أما الرياح، فتهب من القطاع الشمالي وتكون قوية نسبياً إلى قوية قرب السواحل وفي المرتفعات، بينما تسجل سرعات معتدلة في بقية المناطق، مع احتمال هبوب هبات مؤقتاً تتجاوز سرعتها 60 كيلومتراً في الساعة خلال تمركز السحب الرعدية.</p><p>وفيما يتعلق بحالة البحر، فسيكون إجمالاً مضطرباً ثم يتحول تدريجياً مع نهاية النهار إلى شديد الاضطراب.</p><p>وبخصوص درجات الحرارة القصوى، فمن المتوقع أن تراوح معدلاتها بين 07 و12 درجة بالمناطق الجبلية الغربية وأقصى الجنوب، بينما تسجل بين 13 و17 درجة في بقية الجهات.</p>",
+      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798013546.webp",
+      "inline_images": [],
+      "seo_title": "طقس اليوم: سحب كثيفة وأمطار متفرقة بأغلب الجهات",
+      "seo_description": "تعرف على حالة الطقس اليوم الأربعاء مع سحب كثيفة وأمطار متفرقة ورعدية بأغلب مناطق البلاد ورياح قوية قرب السواحل.",
+      "scraped_at": "2026-12-23T09:02:32.273703+00:00"
+    },
+    {
+      "hash": "26d8b419bd3eac24",
+      "lang": "fr",
+      "category": "world",
+      "title": "Liban : le Hezbollah renforce sa mobilisation et bloque l'accès à l'aéroport de Beyrouth",
+      "content_html": "<p>Des sympathisants du Hezbollah ont obstrué, ce mercredi 23 décembre, plusieurs artères de Beyrouth, dont l'axe principal menant à l'aéroport international, marquant une escalade dans la contestation antigouvernementale entamée le 1er décembre.</p><p>Alors que le pays s'apprête à célébrer les fêtes de fin d'année, ces entraves à la circulation figurent parmi les plus significatives depuis que le mouvement pro-iranien a débuté sa mobilisation pour s'opposer à la volonté des autorités de procéder à son désarmement.</p><p>Cette exigence de désarmement constitue l'un des points clés d'un accord scellé en juin entre le Liban et Israël, sous l'égide de l'administration Trump. L'État hébreu fait en effet dépendre son retrait des zones occupées au sud du Liban de la neutralisation de l'arsenal du parti chiite.</p><figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/3a838bae-fea7-11f1-82fb-dda51d11c6f2/w:980/AP26357231283966.jpg\" alt=\"Un voyageur transporte son bagage en franchissant une barrière de sable pour rejoindre l'aéroport de Beyrouth, après que des partisans du Hezbollah en ont bloqué l'accès, le 23 décembre 2026.\" /></figure><p>« Des partisans du Hezbollah ont entravé la route de l'aéroport au moyen de blocs en béton », a rapporté l'agence nationale d'information, précisant que des camions bloquaient l'axe majeur Salim Salam, tandis que des manifestants multipliaient les barrages en incendiant des pneus sur d'autres voies.</p><p>Sur place, il a été constaté la présence de colonnes de fumée s'élevant au-dessus de la capitale libanaise, notamment aux abords du quartier commerçant de Hamra.</p><p>Des embouteillages monstres se sont formés, renforcés par des camions déversant des amas de sable pour consolider les points de blocage.</p><p>La presse locale a relayé des images montrant des bennes à ordures renversées et divers débris jonchant les chaussées pour paralyser le trafic.</p><h2>« Sit-in et actions de protestation »</h2><p>Via les réseaux sociaux, les membres du Hezbollah ont appelé à multiplier les « sit-in et actions de protestation » sur l'ensemble du territoire libanais, « afin de dénoncer la tentative des autorités de dissimuler le crime commis lors de l'attaque contre des manifestants ».</p><p>Mercredi matin, il a également été rapporté que des individus non identifiés avaient mis le feu au sapin de Noël installé sur la place des Martyrs, au cœur de Beyrouth. Les organisateurs du mouvement ont toutefois réfuté toute responsabilité, affirmant que cet incendie était survenu « avant le début des manifestations ».</p><p>Pour afficher ce contenu X (Twitter), il est nécessaire d'autoriser les cookies de mesure d'audience et de publicité.</p><p>Dimanche dernier, suite à une intervention télévisée du chef du Hezbollah, Naïm Qassem, devant près de 200 000 partisans — où il a promis que le mouvement poursuivrait son action « sans limites (...) jusqu'à la réalisation de nos objectifs » — des manifestants ont essuyé des tirs en rentrant du rassemblement. Cet incident a causé le premier décès depuis le début de la vague de blocages.</p><p>Unique entité non-étatique à posséder un arsenal militaire au Liban, le Hezbollah s'insurge contre la décision gouvernementale de saisir une juridiction pénale spéciale après la découverte d'une demi-tonne d'explosifs lui appartenant. Le mouvement soutient que ces stocks étaient destinés à la lutte contre Israël, dont les forces occupent toujours des portions du sud du Liban.</p><p>Le Hezbollah avait impliqué le Liban dans le conflit régional en mars en lançant des attaques contre Israël, provoquant en retour des bombardements et une offensive terrestre.</p><p>Dès le 9 décembre, les partisans du Hezbollah avaient déjà orchestré une démonstration de force d'une ampleur similaire.</p>",
+      "featured_image": "https://s.france24.com/media/display/4f29029c-fea6-11f1-9843-b345180e84f4/w:1280/p:16x9/AP26357253778719.jpg",
+      "inline_images": [
+        "https://s.france24.com/media/display/3a838bae-fea7-11f1-82fb-dda51d11c6f2/w:980/AP26357231283966.jpg"
+      ],
+      "seo_title": "Liban : le Hezbollah bloque l'aéroport de Beyrouth",
+      "seo_description": "Le Hezbollah intensifie sa contestation au Liban en bloquant l'accès à l'aéroport de Beyrouth, s'opposant aux pressions gouvernementales sur son désarmement.",
+      "scraped_at": "2026-12-23T09:04:09.035243+00:00"
+    },
     {
       "hash": "9f213186c7b02a7b",
       "lang": "ar",
@@ -740,45 +778,6 @@
       "seo_title": "Mucem : le président Pierre-Olivier Costa évincé",
       "seo_description": "Le président du Mucem Pierre-Olivier Costa a été officiellement révoqué après des accusations de harcèlement et la fronde des équipes du musée.",
       "scraped_at": "2026-12-22T17:03:48.200573+00:00"
-    },
-    {
-      "hash": "08ac51f564894ac0",
-      "lang": "en",
-      "category": "world",
-      "title": "Ancient church discovery illuminates Sudan's medieval Christian kingdoms",
-      "content_html": "<p>Amidst the vast expanse of northern Sudan's desert, archaeological teams have restarted operations following a forced pause due to conflict, uncovering what may stand as the nation's largest medieval church.</p>\n<p>This remarkable find provides a rare window into a lesser-known era of African history, when the area was governed by the Christian kingdoms of Nubia.</p>\n<p>\"We found one of the largest churches, if not the largest church in Sudan,\" mission head Artur Obluski stated among the remnants of a potential multi-storey cathedral.</p>\n<p>Positioned just steps from the eastern banks of the Nile, the upper portion of the church's once-majestic dome now emerges from the sands, with its actual floor sitting several metres underneath.</p>\n<p>Recently, Polish and Sudanese researchers unearthed an 11-metre (36-foot) staircase leading down to the original ground level of the Great Church of Jesus, which was initially spotted in 2021, revealing dimensions of roughly 47 metres in width and 60 metres in length.</p>\n<p>\"What has been discovered so far is very little compared to the size of the site. Only about two percent has been uncovered,\" remarked Abdelhai Abdelsawi, director of Sudan's National Corporation for Antiquities and Museums.</p>\n<p>Beneath the blazing desert sun, workers and experts wrapped in scarves and protective masks shovel sand into wheelbarrows, slowly inching their way down toward the foundation of the church.</p>\n<p>These excavation efforts had been halted for nearly three years after civil war erupted in April 2023, pitting the Sudanese army against the paramilitary Rapid Support Forces.</p>\n<p>Humanitarian workers estimate the ongoing conflict has claimed over 200,000 lives while triggering the world's most severe hunger and displacement emergencies.</p>\n<p>According to cultural authorities at UNESCO, combatants have stolen and illicitly trafficked thousands of priceless artifacts from heritage sites across the country, leaving over 100 locations damaged, looted, or destroyed.</p>\n<p>\"Unfortunately, for almost three years we were not able to continue our work at Old Dongola because of the war,\" Obluski noted, confirming that operations successfully restarted in 2025.</p>\n<h2>Window into medieval Nubia</h2>\n<p>The monumental find sheds valuable illumination on the Kingdom of Makuria, a prominent medieval Christian Nubian state located across what is presently southern Egypt and northern Sudan.</p>\n<p>Scholars believe the church served as a central house of worship during that era, though its exact function remains to be determined through further digging.</p>\n<p>\"There is also evidence that the site was reused for keeping animals, alongside large quantities of animal bones, pottery and plant-based textiles,\" Obluski explained.</p>\n<p>The scale of its architecture implies that Makuria possessed the necessary resources, organizational capacity, skilled workforce, and political authority to erect massive structures.</p>\n<p>In the words of Abdelsawi, trade within the Kingdom of Makuria involved \"Jewish merchants, as well as traders from Genoa and Venice.\"</p>\n<figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/2b626a18-f51b-11f1-9293-efe0e62d6892/w:980/675c18a3b5bf6c8d72f730c396afb6b48a856c5b.jpg\" alt=\"The church sheds light on the long history of Christianity in Sudan, where only four or five percent of people now belong to the faith\" /></figure>\n<p>Further archaeological digs have shown that the realm imported various foreign commodities, including European, Palestinian, Syrian, and Indian glass beads, Chinese pottery varieties, and timber sourced from Central and West Africa.</p>\n<p>Although modern Christians make up roughly four to five percent of the overall Sudanese population, these ancient remains highlight the deep roots of the faith in the region.</p>\n<p>\"This discovery makes one thing clear, namely that during the Middle Ages the Christian Kingdom of Makuria played a very important role\" politically, economically and militarily, said Abdelsawi.</p>\n<p>To display this content from YouTube, you must enable advertisement tracking and audience measurement.</p>\n<p>One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.</p>\n<figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/212d92da-2775-11f1-a60e-005056a90284/w:1024/p:16x9/EN-20260323-215438-215657-CS.jpg\" alt=\"Ivory Coast heritage sites under threat despite significant discoveries\" /></figure>\n<p>According to Obluski, the excavation's most significant hurdle is paradoxically tied to the church's remarkably well-preserved condition.</p>\n<p>Estimating that the process could take another three to five years, the crew faces the monumental task of extracting the structure—which they compare in size to the White House—out of the sand intact.</p>\n<p>\"And we are still high above the floor level,\" Obluski added.</p>\n<p>Portions of the building require immediate structural stabilization to avoid wall collapses, while newly revealed painted murals demand careful preservation work.</p>\n<p>Local tourism director Abeer Babaker confirmed that the team has already uncovered depictions of Jesus and the Virgin Mary, \"along with the staircase and a mural in the church.\"</p>\n<p>\"People are already excited to come see the discovery,\" Babaker noted, expressing hope that the site might spark \"substantial domestic tourism.\"</p>\n<p>Northern and eastern Sudanese historical landmarks, featuring numerous ancient pyramids, have experienced a modest rise in local visitors amid a war that has disrupted education and employment for millions.</p>",
-      "featured_image": "https://s.france24.com/media/display/2bdbe884-f51b-11f1-8c6f-efe0e62d6892/w:1280/p:16x9/d11536e15edc22229ea58f5ad55405b8499e1a30.jpg",
-      "inline_images": [
-        "https://s.france24.com/media/display/2b626a18-f51b-11f1-9293-efe0e62d6892/w:980/675c18a3b5bf6c8d72f730c396afb6b48a856c5b.jpg",
-        "https://s.france24.com/media/display/212d92da-2775-11f1-a60e-005056a90284/w:1024/p:16x9/EN-20260323-215438-215657-CS.jpg"
-      ],
-      "seo_title": "Medieval Church Unearthed in Sudan Reveals Nubian History",
-      "seo_description": "Archaeologists resume work in Sudan to uncover a massive medieval church, shedding light on the Christian kingdoms of Nubia and the Kingdom of Makuria.",
-      "scraped_at": "2026-12-22T17:04:03.614093+00:00"
-    },
-    {
-      "hash": "f63f00163ae8f6c3",
-      "lang": "ar",
-      "category": "tunisia",
-      "title": "القلعة الكبرى: توقيف مشتبه به في قضية تعذيب كلب",
-      "content_html": "<p>قررت النيابة العمومية لدى المحكمة الابتدائية بسوسة 2، إيقاف شخص على ذمة التحقيق للاشتباه في ضلوعه في واقعة تعذيب حيوان، وذلك بحسب تصريحات رفيق بوخامة، الناطق الرسمي باسم المحكمة.</p><p>وقد جاء هذا الإجراء عقب تقديم شكايتين رسميتين من قبل مواطنة وجمعية الرحمة للرفق بالحيوان، مما دفع السلطات إلى فتح بحث عدلي للوقوف على تفاصيل الحادثة وتحديد المسؤوليات القانونية المترتبة عنها.</p><p>وأشار المصدر القضائي إلى أن الأجهزة الأمنية نجحت في تحديد هوية الشخص المعني، حيث تم استجوابه قبل أن تتخذ النيابة قرارها بالاحتفاظ به لاستكمال مجريات التحقيق.</p><p>وفي ظل تزايد حوادث الاعتداء على الحيوانات، تبرز ضرورة ملحة لمراجعة الأطر التشريعية الحالية وسن قوانين أكثر صرامة توفر حماية فعلية للحيوانات وتضع حداً لكافة أشكال العنف الممارس ضدها.</p><p>جدير بالذكر أن مرتكبي جرائم التنكيل بالحيوانات قد يواجهون عقوبات سالبة للحرية تصل إلى خمس سنوات، استناداً إلى مقتضيات الفصلين 25 و26 من الأمر الصادر بتاريخ 15 ديسمبر 1896.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1797954800.webp",
-      "inline_images": [],
-      "seo_title": "القلعة الكبرى: توقيف مشتبه به في قضية تعذيب كلب",
-      "seo_description": "قررت النيابة العمومية بسوسة 2 الاحتفاظ بشخص مشتبه به في تعذيب كلب، وذلك بعد شكايات تقدمت بها مواطنة وجمعية للرفق بالحيوان في القلعة الكبرى.",
-      "scraped_at": "2026-12-22T16:02:01.407874+00:00"
-    },
-    {
-      "hash": "eefdd6eeb63147f0",
-      "lang": "ar",
-      "category": "sports",
-      "title": "مخاوف من استبعاد تونس من مونديال اليد عقب حل المكتب الجامعي",
-      "content_html": "<p>تلقت كل من وزارة الشباب والرياضة والجامعة التونسية لكرة اليد، مساء يوم الاثنين 21 ديسمبر 2026، مراسلة رسمية من الاتحاد الدولي لكرة اليد، وذلك على خلفية القرار الحكومي القاضي بحل المكتب الجامعي وتعيين هيئة تسييرية مؤقتة.</p><p>وقد تضمنت المراسلة الدولية طلباً موجهاً لوزارة الإشراف بضرورة تقديم كافة الحجج والمؤيدات القانونية التي استندت إليها في قرار حل المكتب، مع منحها مهلة زمنية أقصاها أسبوع واحد للرد على الاستفسارات المتعلقة بحيثيات هذا الإجراء ودوافعه.</p><p>من جهة أخرى، أعرب الاتحاد الدولي عن استغرابه من غياب إجراءات التقاضي، حيث لم يُمنح أعضاء المكتب الجامعي المنحل حق الدفاع عن أنفسهم أو الاستماع إليهم قبل تنفيذ القرار، كما طالب الاتحاد بضرورة استشارته مسبقاً بشأن الأسماء التي تم اختيارها لتشكيل الهيئة التسييرية الجديدة.</p><p>وفي سياق متصل، حملت المراسلة تحذيراً شديد اللهجة، حيث هدد الاتحاد الدولي بتجميد عضوية تونس، وهو إجراء قد يؤدي إلى حرمان المنتخب الوطني من خوض غمار بطولة العالم لكرة اليد المزمع إقامتها في ألمانيا الشهر المقبل.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1797954928.webp",
-      "inline_images": [],
-      "seo_title": "مخاوف من استبعاد تونس من مونديال اليد عقب حل المكتب الجامعي",
-      "seo_description": "الاتحاد الدولي لكرة اليد يهدد بتجميد عضوية تونس ويطالب بتوضيحات قانونية حول قرار حل المكتب الجامعي، مما يهدد مشاركة المنتخب في بطولة العالم.",
-      "scraped_at": "2026-12-22T16:03:25.440929+00:00"
     }
   ]
 }
