@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-26T01:30:41.377907+00:00",
+  "updated_at": "2026-12-26T02:01:20.490096+00:00",
   "items": [
+    {
+      "hash": "656fe65629745820",
+      "lang": "en",
+      "category": "world",
+      "title": "Morocco Names Zineb Bentahila as Inaugural Ambassador to Israel",
+      "content_html": "<p>King Mohammed VI of Morocco officially appointed Zineb Bentahila as the nation's representative to Israel this Monday, according to an announcement from the Moroccan government.</p><p>Israeli Foreign Minister Yair Lapid praised the selection of the Moroccan envoy, noting that it creates a path toward a more promising future.</p><blockquote>\"I welcome the decision by the Moroccan king to raise the level of relations with Israel,\" he posted on X, further stating that the ambassador would be received by Israel with \"open arms.\"</blockquote><p>Morocco stands as one of four Arab nations—alongside Bahrain, the United Arab Emirates, and Sudan—that initiated the normalization of diplomatic ties with Israel in 2020 through agreements facilitated by the United States. Israel also maintains separate peace treaties with Jordan and Egypt.</p><h2>'Moving moment for all Israeli citizens'</h2><p>Israeli Prime Minister Gadi Eisenkot also expressed his approval of the development, remarking: \"This is a moving moment for all Israeli citizens, particularly those with Moroccan roots.\"</p><p>The current prime minister shares these Moroccan origins himself, marking the first time an Israeli leader has held a background rooted in North Africa or the Middle East.</p><blockquote>\"Relations between Israel and Morocco are founded on a shared history, a rich heritage and values of cooperation and fraternity, which constitute a central pillar of stability and prosperity in the Middle East.\"</blockquote><p>US presidential adviser Jared Kushner and envoy Steve Witkoff also offered their support for the decision, celebrating the American-brokered Abraham Accords that enabled Israel to build relationships with several Arab states in 2020, Morocco included.</p><p>This diplomatic step occurs as Israel attempts to repair its standing with the global community following the damage caused by its intense military campaign against Hamas in Gaza.</p><p>During a handover ceremony shortly after assuming office, Lapid pledged on Sunday to rectify the \"catastrophic\" diplomatic approach taken by former prime minister Benjamin Netanyahu, while recognizing the \"human tragedy\" currently occurring in the Gaza Strip.</p><blockquote>\"After October 7, the greatest disaster to befall the Jewish people since the Holocaust, when the entire world sought only to support us, catastrophic mismanagement and persistent irresponsibility caused the most severe diplomatic crisis in Israel's history,\" Lapid explained.</blockquote><blockquote>\"Not everything will change in two weeks. But we will be a normal government, with a very normal prime minister, Gadi Eisenkot. He is a decent, wise and moderate man who has no desire to fight with the entire world.\"</blockquote><p>Touching upon a major factor that has harmed Israel's international image, Lapid expressed empathy for the plight of Palestinian civilians in Gaza, an area largely leveled by the Israeli military, which has also displaced nearly the entire population following the October 7 attacks.</p><p>He emphasized that Israel remains committed to targeting Hamas, stating it is \"inconceivable\" for the group to remain armed or in control of the territory.</p><blockquote>\"On the other hand, the suffering of the residents of Gaza -- 1.4 million people living in tents without electricity, heating or sewage systems -- is a human tragedy and contributes nothing to Israel's security,\" he stated.</blockquote><blockquote>\"Human suffering is not a weapon.\"</blockquote>",
+      "featured_image": "https://s.france24.com/media/display/7a1da7d0-f7fa-11f1-9acd-bff35957a09a/w:1280/p:16x9/AFP-20260116-bial06642-v1-HighRes-Bial06642.jpg",
+      "inline_images": [],
+      "seo_title": "Morocco Names Zineb Bentahila as Inaugural Ambassador to Israel",
+      "seo_description": "Morocco has appointed Zineb Bentahila as its first ambassador to Israel, a move welcomed by Israeli officials as a step toward regional stability.",
+      "scraped_at": "2026-12-26T02:01:18.856488+00:00"
+    },
     {
       "hash": "160119937005b3db",
       "lang": "fr",
@@ -770,18 +782,6 @@
       "seo_title": "النادي القربي: ضائقة مالية تضع طموحات الصعود في مهب الريح",
       "seo_description": "يواجه النادي القربي أزمة مالية خانقة تهدد مسيرته نحو الصعود، رغم البداية القوية في مرحلة الذهاب، وسط مطالب بدعم الفريق لتجاوز هذه العقبات.",
       "scraped_at": "2026-12-25T11:02:44.924991+00:00"
-    },
-    {
-      "hash": "fb477aca9d82d7a9",
-      "lang": "ar",
-      "category": "sports",
-      "title": "الرابطة المحترفة الأولى: مواعيد مباريات اليوم الجمعة وتعيينات الحكام",
-      "content_html": "<p>تنطلق اليوم الجمعة، الموافق 25 ديسمبر 2026، منافسات الدفعة الأولى من الجولة الثانية عشرة لبطولة الرابطة المحترفة الأولى لكرة القدم، ابتداءً من الساعة الثانية ظهرًا (14:00)، وفق البرنامج وتعيينات الحكام التالية:</p><p>الجمعة 25 ديسمبر 2026 – الساعة 14:00</p><p>مركب الهادي النيفر: الملعب التونسي – شبيبة العمران (القناة الوطنية 1)</p><p>- حكم الساحة: أحمد الذوادي | حكم تقنية الفيديو (VAR): هيثم قيراط</p><p>ملعب 15 أكتوبر: النادي البنزرتي – تقدم ساقية الداير (القناة الوطنية 2)</p><p>- حكم الساحة: فرج عبد اللاوي | حكم تقنية الفيديو (VAR): أيمن النصري</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798196268.webp",
-      "inline_images": [],
-      "seo_title": "الرابطة الأولى: برنامج مباريات الجمعة وتعيينات الحكام",
-      "seo_description": "تعرف على مواعيد مباريات اليوم الجمعة ضمن الجولة 12 من بطولة الرابطة المحترفة الأولى لكرة القدم وتعيينات حكام الساحة وتقنية الـVAR.",
-      "scraped_at": "2026-12-25T11:03:20.302604+00:00"
     }
   ]
 }
