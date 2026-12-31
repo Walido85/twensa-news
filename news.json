@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-31T06:02:08.696454+00:00",
+  "updated_at": "2026-12-31T07:03:21.721772+00:00",
   "items": [
+    {
+      "hash": "40a74d0f0b54f4ac",
+      "lang": "ar",
+      "category": "tunisia",
+      "title": "ريان العيساوي يفسخ عقده مع اتحاد تطاوين بدواعٍ شخصية",
+      "content_html": "<p>أعلن اللاعب ريان العيساوي عن رحيله عن صفوف الاتحاد الرياضي بتطاوين نتيجة لظروف خاصة، ليضع بذلك حدّاً لمشواره مع النادي الذي بدأه خلال الميركاتو الصيفي الفائت.</p><p>ويُذكر أن العيساوي كان قد وقّع لصفوف اتحاد تطاوين في صفقة لمدة موسمين، ونجح طيلة فترة إشعاعه مع النادي في إحراز هدف وحيد لصالح الفريق.</p>",
+      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798700171.webp",
+      "inline_images": [],
+      "seo_title": "ريان العيساوي يغادر اتحاد تطاوين لأسباب شخصية",
+      "seo_description": "اللاعب ريان العيساوي يغادر الاتحاد الرياضي بتطاوين لأسباب شخصية، منهياً تجربته مع الفريق بعد انضمامه في الميركاتو الصيفي الماضي.",
+      "scraped_at": "2026-12-31T07:01:05.863570+00:00"
+    },
+    {
+      "hash": "405eafeae41daadd",
+      "lang": "ar",
+      "category": "world",
+      "title": "إندونيسيا: زلزال بقوة 6.1 درجات يضرب قبالة سواحل جزيرة جاوا",
+      "content_html": "<p>ضربت هزة أرضية قوية بلغت شدتها 6.1 درجات على مقياس ريختر قبالة السواحل الشرقية لجزيرة جاوا الإندونيسية يوم الخميس، بحسب ما أفادت به مراكز رصد الزلازل، دون أن يتم إصدار أي تحذيرات بشأن احتمال وقوع أمواج مد عاتية (تسونامي).</p><p>وأشارت البيانات الجيوفيزيائية إلى أن بؤرة الزلزال حددت على مسافة تصل إلى نحو 146 كيلومتراً إلى الجنوب من منطقة بويولانغو الواقعة بشرق جاوا، وعلى عمق سحيق بلغ 72 كيلومتراً تحت سطح الأرض.</p>",
+      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798697680.webp",
+      "inline_images": [],
+      "seo_title": "زلزال بقوة 6.1 درجات يضرب قبالة سواحل جاوا بإندونيسيا",
+      "seo_description": "هزة أرضية بقوة 6.1 درجات تضرب قبالة سواحل جزيرة جاوا الشرقية في إندونيسيا دون إصدار تحذيرات من حدوث تسونامي.",
+      "scraped_at": "2026-12-31T07:01:39.018330+00:00"
+    },
+    {
+      "hash": "7eccc114d70c77fb",
+      "lang": "ar",
+      "category": "world",
+      "title": "تركيا: مصرع 23 شخصاً وإصابة 25 إثر انقلاب حافلة",
+      "content_html": "<p>أسفر انقلاب حافلة ركاب كانت تسير على طريق سريع يقع في الجزء الشرقي من الأراضي التركية عن مصرع ثلاثة وعشرين شخصاً وإصابة خمسة وعشرين آخرين بجروح متفاوتة، وذلك بحسب ما صرح به وزير الداخلية مصطفى تشيفتشي، اليوم الخميس.</p><p>وقد نشر تشيفتشي تدوينة عبر منصة التواصل الاجتماعي ''إكس'' قال فيها: ''للأسف، لقي 23 شخصاً حتفهم وأصيب 25 في حادث مروري وقع تحديداً في منطقة تورتوم التابعة لولاية أرضروم''، من دون أن يورد أي تفاصيل إضافية حول ملابسات الحادث.</p>",
+      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798697351.webp",
+      "inline_images": [],
+      "seo_title": "تركيا: 23 قتيلاً و25 جريحاً بانقلاب حافلة في أرضروم",
+      "seo_description": "مقتل 23 شخصاً وإصابة 25 آخرين في حادث انقلاب حافلة سياحية بمنطقة تورتوم في ولاية أرضروم التركية، بحسب تصريحات وزير الداخلية.",
+      "scraped_at": "2026-12-31T07:02:07.096060+00:00"
+    },
+    {
+      "hash": "4769618c78a8b9a2",
+      "lang": "fr",
+      "category": "world",
+      "title": "Le secrétaire général de l'ONU préconise un cadre de régulation de l'IA d'ici un an",
+      "content_html": "<p>À l'occasion d'une conférence organisée dans les Caraïbes, le secrétaire général de l'ONU a invité lundi 23 novembre la communauté internationale à concevoir, d'ici douze mois, un système destiné à encadrer les dangers de l'intelligence artificielle.</p><p>\"J'appelle aujourd'hui les États membres à coordonner leurs efforts pour élaborer, d'ici l'année prochaine, un cadre multilatéral de gestion des risques liés à l'IA, inclusif, fondé sur des principes et surveillé de manière indépendante et crédible\", a affirmé Antonio Guterres, dont le mandat s'achève à la fin de l'année.</p><p>Alors qu'il s'apprête à quitter son poste, Antonio Guterres insiste sur la nécessité de réguler l'intelligence artificielle tout en demandant des mesures fermes contre le déploiement des armes autonomes létales, régulièrement désignées sous le nom de \"robots tueurs\".</p><p>Mettre en place un encadrement mondial de l'IA pourrait néanmoins s'avérer ardu, dans la mesure où les deux géants du domaine, les États-Unis et la Chine, luttent pour maintenir leur suprématie technologique. Selon le patron des Nations unies, une étape initiale consisterait à s'accorder sur des normes de sécurité partagées, un protocole d'évaluation ainsi que des exigences fondamentales pour un contrôle indépendant.</p><h2>Les autorités de régulation américaines hésitent à s'interposer</h2><p>En septembre dernier, le dirigeant d'Anthropic, Dario Amodei, celui d'OpenAI, Sam Altman, tout comme Elon Musk à la tête de SpaceX, ont plaidé en faveur d'un freinage dans le rythme de développement de l'intelligence artificielle. À l'inverse, d'autres acteurs majeurs tels que Jensen Huang, à la direction de Nvidia, ou Mark Zuckerberg, patron de Meta, privilégient la poursuite à grande vitesse des avancées dans ce secteur.</p><p>Du côté des instances de régulation aux États-Unis, la volonté d'intervenir demeure modérée. Durant le mois de septembre, le président Donald Trump a rassemblé les grands dirigeants de cette industrie, lesquels ont opté pour la signature d'un code de bonne conduite reposant sur le volontariat.</p><p>\"Il est clair que les institutions doivent être réformées afin de s'adapter aux réalités du monde actuel\", a précisé Antonio Guterres en répondant à une question de la presse. \"Cela vaut pour l'ONU, pour l'architecture financière internationale et pour le système commercial international\", a-t-il poursuivi.</p><p>Par ailleurs, le chef de l'ONU a mentionné qu'il conseillerait à son successeur de garantir un véritable encadrement de cette technologie afin que \"l'humanité conserve le contrôle de notre monde\".</p>",
+      "featured_image": "https://s.france24.com/media/display/e51a5ede-dddd-11f1-ab12-29048b396e03/w:1280/p:16x9/2026-11-11T095333Z-478881187-RC2LLOANGT8G-RTRMADP-3-CLIMATE-COP31.jpg",
+      "inline_images": [],
+      "seo_title": "L'ONU préconise un cadre de régulation de l'IA d'ici un an",
+      "seo_description": "Antonio Guterres appelle les États membres à établir un cadre de régulation de l'IA d'ici un an pour limiter ses risques mondiaux.",
+      "scraped_at": "2026-12-31T07:02:37.224711+00:00"
+    },
+    {
+      "hash": "ae734b9508bf5a38",
+      "lang": "fr",
+      "category": "economy",
+      "title": "Cybersécurité : les réflexes essentiels pour contrer les intrusions",
+      "content_html": "<p>Chaque jour, des millions d'adresses électroniques, de numéros de téléphone, d'identifiants et de clichés personnels se retrouvent exposés sur le dark web, à la merci d'escrocs et d'usurpateurs. Avec l'émergence de modèles d'IA toujours plus performants, les startups spécialisées ont ouvert une véritable boîte de Pandore : elles ont facilité et accéléré les méthodes permettant aux cybercriminels de dérober nos informations privées.</p><p>\"Là où il fallait autrefois plusieurs jours et une intervention humaine pour compromettre un système robuste, l'IA a automatisé et accéléré le processus : une heure suffit parfois pour mener une attaque complète, ne laissant aucune chance aux défenseurs de réagir\", analyse Sofiane Belatach, consultant en cybersécurité. \"Et ce n'est que le début\", déplore-t-il.</p><p>Bien que cette situation puisse inquiéter – au point que certaines institutions financières recommandent de conserver une réserve de liquidités en cas de turbulences bancaires – il est préférable de ne pas céder à la panique. Certes, les malfaiteurs conservent souvent une longueur d'avance sur les autorités. Cependant, en attendant des dispositifs de protection plus sophistiqués, il est possible de limiter les risques en adoptant plusieurs \"gestes barrières\" numériques pour prévenir toute compromission :</p><h2>Les mises à jour : bien plus qu'une simple question d'interface</h2><p>Face à une notification de mise à jour sur votre navigateur ou votre téléphone, la tentation de remettre l'opération à plus tard est grande. Pourtant, \"ces mises à jour servent avant tout à corriger des vulnérabilités\", souligne Sofiane Belatach, qui organise régulièrement des sessions de sensibilisation pour ses clients.</p><p>\"Plus un système est actualisé, plus il est capable de se protéger\". En effet, à chaque nouvelle version, les éditeurs de logiciels déploient des correctifs pour colmater les failles de sécurité exploitées par les pirates pour pénétrer les systèmes.</p><h2>Utiliser un gestionnaire pour centraliser ses mots de passe</h2><p>Il est tentant de réutiliser le nom de son animal de compagnie pour tous ses accès. Toutefois, ajouter un simple chiffre à votre mot de passe habituel est une stratégie risquée. Si \"Noisette82\" a été compromis lors d'une fuite de données sur une plateforme de streaming, un pirate pourra aisément deviner \"Noisette63?\" pour accéder à votre messagerie.</p><p>Privilégiez donc des mots de passe longs et complexes : les autorités de cybersécurité recommandent un minimum de 12 caractères, incluant majuscules, minuscules, chiffres et caractères spéciaux. Il est tout à fait possible de les générer et de les stocker via un gestionnaire de mots de passe. \"Pensez à modifier vos codes en cas de doute\", conseille-t-on. Parmi les outils reconnus, on retrouve KeePass, Bitwarden ou encore le trousseau d'accès Apple.</p><p>\"Le terme 'mot de passe' est inapproprié\", précise Alessandro Fiorentino, expert en protection des données. \"Il s'agit d'un langage militaire pour un mot partagé : nous devrions plutôt parler de 'code confidentiel'\".</p><p>Un seul code ne suffit plus. Pour les comptes disposant de privilèges d'administration, il est fortement conseillé d'activer l'authentification à double facteur. Cette seconde barrière de sécurité, via une application d'authentification générant des codes temporaires, renforce considérablement la protection.</p><h2>Des tentatives d'hameçonnage toujours plus sophistiquées</h2><p>Les avancées de l'IA permettent désormais aux pirates de rendre leurs campagnes de phishing bien plus crédibles et personnalisées. Finis les messages génériques truffés de fautes d'orthographe. Les assaillants sont désormais capables d'inventer des scénarios très réalistes pour vous piéger.</p><p>Les règles de prudence restent inchangées : \"Il faut systématiquement vérifier l'adresse de l'expéditeur : est-elle connue ?\", interroge Alessandro Fiorentino, également vice-président de l'association Privacy Tech. \"Dans 9 cas sur 10, le danger est évitable.\" Examinez attentivement le nom de domaine : est-il correctement orthographié ? Demandez-vous si la demande d'informations est légitime et, en cas de doute, contactez le support officiel par les canaux habituels.</p><h2>L'erreur humaine, le maillon faible</h2><p>C'est souvent le facteur humain qui permet aux pirates de s'introduire dans les bases de données, qu'ils soient motivés par l'appât du gain ou par des visées politiques. Une erreur est vite arrivée. \"Ils exploitent nos peurs et nos émotions\", affirme Sofiane Belatach.</p><p>\"C'est le principe même de l'arnaque au faux conseiller bancaire : ils possèdent parfois tant d'informations sur vous qu'ils parviennent à inspirer confiance\", ajoute Alessandro Fiorentino. \"Mais chaque fois qu'une pression est exercée pour agir dans l'urgence, c'est le signe d'une tentative d'escroquerie\", conclut-il.</p><p>Le risque zéro n'existe pas et personne n'est à l'abri.</p>",
+      "featured_image": "https://s.france24.com/media/display/5e26eb5c-0490-11f2-a982-59ec80bf33d0/w:1280/p:16x9/AP26364311227898.jpg",
+      "inline_images": [],
+      "seo_title": "Cybersécurité : les réflexes essentiels pour contrer les intrusions",
+      "seo_description": "Face à la montée des cyberattaques dopées à l'IA, découvrez les gestes barrières numériques indispensables pour protéger vos données personnelles.",
+      "scraped_at": "2026-12-31T07:03:07.854303+00:00"
+    },
+    {
+      "hash": "522e197b0281db5d",
+      "lang": "en",
+      "category": "world",
+      "title": "Updates: Ukraine-Russia Ceasefire Active as US Tracks Progress",
+      "content_html": "<h2>Washington tracks the ongoing 48-hour truce between Moscow and Kyiv</h2>\n<p>American authorities are keeping a close eye on the second phase of a trio of 48-hour temporary truces agreed upon by both Russia and Ukraine, according to a statement from the US European Command (EUCOM).</p>\n<p>\"The second 48-hour ceasefire between Ukraine and Russia is in effect,\" EUCOM shared via social media late on the evening of December 30.</p>\n<p>\"The United States continues to facilitate the establishment of a monitoring mechanism [...] to ensure communication and transparency between the parties.\"</p>\n<h2>Xi assures Putin of continued close engagement through 2027</h2>\n<p>Chinese leader Xi Jinping communicated to his Russian counterpart Vladimir Putin on Thursday his intention to \"maintain close exchanges\" throughout the year 2027, as highlighted by official state media outlets.</p>\n<p>\"Xi Jinping emphasised that in 2027, he is willing to maintain close exchanges with President Putin to guide China-Russia relations to always move forward steadily in the right direction and make new contributions to improving the well-being of the two peoples and promoting world development and progress,\" the report stated.</p>\n<h2>New Year truce takes effect following fatal attacks</h2>\n<p>A temporary 48-hour New Year truce mediated by the United States between Russia and Ukraine commenced late Wednesday, following mutual accusations from Moscow and Kyiv regarding lethal bombardments that claimed over 20 lives.</p>\n<p>The cessation of hostilities started at 9:01 pm (2101 GMT) and is scheduled to run until the exact same hour on January 1, as confirmed by both the Russian and Ukrainian military commands.</p>",
+      "featured_image": "https://s.france24.com/media/display/f4fcf9ba-04e3-11f2-a9e4-c96e65c7c051/w:1280/p:16x9/AP26364361708980.jpg",
+      "inline_images": [],
+      "seo_title": "Ukraine-Russia Truce Active as US Monitors and Xi Speaks",
+      "seo_description": "Follow updates as a US-backed 48-hour ceasefire between Russia and Ukraine takes effect, alongside diplomatic developments between Beijing and Moscow.",
+      "scraped_at": "2026-12-31T07:03:20.971883+00:00"
+    },
     {
       "hash": "7903ab8d7894bb0e",
       "lang": "fr",
@@ -705,84 +777,6 @@
       "seo_title": "رئيس الذكاء الاصطناعي في ميتا يعتذر عن إساءته للبشر",
       "seo_description": "قدم ألكسندر وانغ، مسؤول الذكاء الاصطناعي في ميتا، اعتذاراً رسمياً بعد وصفه البشر بالأغبياء، موضحاً سياق تصريحاته الاستفزازية في سيليكون فالي.",
       "scraped_at": "2026-12-30T13:00:57.733840+00:00"
-    },
-    {
-      "hash": "a284487c88db34bc",
-      "lang": "ar",
-      "category": "sports",
-      "title": "تغييرات فنية مرتقبة في الاتحاد المنستيري: رضوان سليمان لخلافة 'فانيا'",
-      "content_html": "<p>يشهد فرع كرة السلة بالاتحاد الرياضي المنستيري تحركات واسعة لإعادة هيكلة جهازه الفني والإداري، وذلك في أعقاب الخسارة الأخيرة أمام النادي الإفريقي. وتتجه بوصلة إدارة النادي نحو إنهاء التعاقد مع المدرب الكرواتي \"فانيا\" بالتراضي، مع التوصل إلى اتفاق مع رضوان سليمان لتولي زمام الإدارة الفنية للفريق الأول، حيث بدأ الأخير بالفعل مهامه الميدانية في تدريبات صباح اليوم الأربعاء، بانتظار التوقيع الرسمي على العقود.</p><p>ويعد اختيار رضوان سليمان محطة فارقة في تاريخ النادي، فهو أحد أبرز أبناء الفريق الذين حملوا قميصه طويلاً وتوجوا معه بألقاب عديدة كقائد ميداني. وتعتبر هذه الخطوة التجربة التدريبية الأولى له، حيث يستهل مساره الجديد من البيت الذي شهد تألقه الرياضي الكبير.</p><p>وفيما يخص الطاقم الفني المعاون، من المنتظر الإبقاء على المعد البدني أيمن قاسم، مع ترك الحرية للمدرب الجديد في انتقاء طاقمه المساعد، بينما تشير الترتيبات الإدارية إلى عودة وليد بوسلامة لمرافقة فريق الأكابر. كما تسارع الإدارة الخطى لإنهاء إجراءات تأهيل المحترف الأمريكي الجديد \"جوزيف يونغ\" ليكون جاهزاً لتعزيز صفوف الفريق في أقرب وقت.</p><p>وتأتي هذه التعديلات في توقيت حساس تزامناً مع التحضيرات للمشاركة في الدوري الإفريقي لكرة السلة «BAL»، وهو رهان قاري كبير يسعى الاتحاد المنستيري من خلاله إلى توفير كافة المتطلبات الفنية والبشرية لضمان الظهور بمستوى تنافسي يليق بسمعة النادي.</p><p>وعلى صعيد آخر، يترقب النادي ما ستؤول إليه قرارات الجهات المختصة بخصوص الأحداث التي شهدتها المباراة الأخيرة ضد النادي الإفريقي، وما قد يترتب عليها من إجراءات تنظيمية أو تحكيمية.</p><p>وبين مساعي ترميم الجهاز الفني، وحسم الملفات الإدارية، والاستعداد للاستحقاقات المحلية والقارية، يمر الاتحاد المنستيري بمنعطف حاسم، حيث يعول النادي على قدرة رضوان سليمان في استعادة توازن الفريق بفضل خبرته الكبيرة بأروقة النادي، وذلك تمهيداً لخوض غمار تحديات مسابقة «BAL» بكل قوة.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798635142.webp",
-      "inline_images": [],
-      "seo_title": "الاتحاد المنستيري يقترب من تعيين رضوان سليمان مدرباً للفريق",
-      "seo_description": "الاتحاد المنستيري يتجه لإنهاء التعاقد مع المدرب فانيا وتعيين رضوان سليمان لقيادة الفريق في المرحلة المقبلة استعداداً لمسابقة الدوري الإفريقي.",
-      "scraped_at": "2026-12-30T13:02:11.950910+00:00"
-    },
-    {
-      "hash": "4506ae7cb2c12cbb",
-      "lang": "ar",
-      "category": "sports",
-      "title": "كريم الهلالي يستعيد منصبه في جامعة كرة اليد بقرار وزاري جديد",
-      "content_html": "<p>أصدرت وزارة الشباب والرياضة قراراً يقضي بإلغاء الإجراء السابق الصادر بتاريخ 18 ديسمبر 2026، والذي كان يهدف إلى إنهاء مهام ستة أعضاء من المكتب الجامعي للجامعة التونسية لكرة اليد، بمن فيهم رئيسها كريم الهلالي، مع تعيين مكتب وقتي بدلاً منهم.</p><p>ووفقاً لمقتضيات القرار الجديد، فقد تقرر استعادة الأعضاء الستة المذكورين لمهامهم وصفتهم داخل المكتب الجامعي للجامعة التونسية لكرة اليد، مع إنهاء عمل المكتب المؤقت الذي تم تشكيله بموجب قرار 18 ديسمبر 2026.</p><p>كما تضمن القرار توجيهاً بإعادة الأوضاع إلى ما كانت عليه قبل صدور القرار الذي تم إلغاؤه، على أن يسري مفعول هذا التوجه فور التوقيع عليه.</p><p>وقد جاء هذا القرار استناداً إلى المراسلة الواردة من الاتحاد الدولي لكرة اليد بتاريخ 28 ديسمبر، حيث عبر الاتحاد عن رفضه القاطع لإقالة الأعضاء الستة المنتخبين، كما رفض الاعتراف بشرعية المكتب المؤقت المعين من قبل الوزارة، معتبراً جميع قراراته باطلة، بما في ذلك تلك المتعلقة بالدعوة للانتخابات أو الإشراف عليها، مطالباً بعودة المكتب المنتخب لممارسة مهامه.</p><p>وفي سياق متصل، حذر الاتحاد الدولي لكرة اليد من أن استمرار الوضع الراهن وعدم السماح للمكتب المنتخب باستئناف نشاطه قد يؤدي إلى تداعيات وخيمة على أنشطة الجامعة التونسية ومشاركاتها الدولية، وعلى رأسها خطر تجميد مشاركة المنتخبات الوطنية في الاستحقاقات الخارجية، بدءاً من بطولة العالم في ألمانيا المقررة في جانفي القادم، بالإضافة إلى استبعاد أي ممثلين تعينهم الجامعة للمشاركة في تلك الفعاليات.</p><figure class=\"wp-block-image size-large\"><img src=\"https://content.mosaiquefm.net/uploads/ckFiles/1798633874.jpg\" alt=\"بعد حل المكتب الوقتي: كريم الهلالي يعود إلى جامعة كرة اليد بقرار وزاري\" /></figure>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798634276.webp",
-      "inline_images": [
-        "https://content.mosaiquefm.net/uploads/ckFiles/1798633874.jpg"
-      ],
-      "seo_title": "كريم الهلالي يعود لرئاسة جامعة كرة اليد بقرار وزاري",
-      "seo_description": "وزارة الشباب والرياضة تلغي قرار حل المكتب الجامعي لكرة اليد وتعيد كريم الهلالي وأعضاء المكتب المنتخبين لمهامهم بعد ضغوط الاتحاد الدولي.",
-      "scraped_at": "2026-12-30T13:04:12.335000+00:00"
-    },
-    {
-      "hash": "f0d23fb755426283",
-      "lang": "fr",
-      "category": "world",
-      "title": "Kering : la famille Pinault maintient sa confiance envers Luca de Meo après la fuite de propos polémiques",
-      "content_html": "<p>« Luca de Meo bénéficie de la pleine confiance de la famille Pinault », a affirmé ce mercredi un porte-parole des actionnaires majeurs du groupe, sans apporter davantage de commentaires.</p><p>Le géant du luxe Kering, présidé par le milliardaire François-Henri Pinault, traverse une tourmente médiatique depuis la divulgation d'un enregistrement où Luca de Meo qualifie ses clients fidèles de « vaches à lait », des déclarations isolées de leur contexte selon la société.</p><p>À la Bourse de Paris, la valeur du titre, luttant déjà pour redynamiser son chiffre d'affaires, chutait de 3,06 % ce mercredi à 12h20 GMT, s'établissant à 145,58 euros.</p><p>Depuis le début de l'année, Kering enregistre la deuxième plus forte baisse au sein du CAC 40, essuyant un plongeon de 51,97 %.</p><p>Les « VIC », désignant la clientèle très haut de gamme, « sont des fous capables de dépenser 20, 30, 50 ou 100 000 euros par an. Il faut être fou pour faire cela, mais nous les apprécions énormément », s'était exprimé Luca de Meo lors d'un rassemblement avec les équipes de sa marque Gucci, le 3 décembre dernier près de Florence, en Italie.</p><p>« Ce sont des figures familières, nous dînons ensemble à Venise lors du festival de cinéma, ils deviennent quasiment des proches. Ce sont toujours ces mêmes 23 clients que l'on trait comme des vaches, jusqu'à épuisement. C'est bien commode », avait poursuivi le responsable.</p><p>La séquence vidéo a initialement été diffusée mardi sur Instagram par un ex-cadre de Kering engagé dans un litige avec le groupe, avant d’être largement relayée dans le secteur.</p><p>L'ancien patron de Renault a pris les commandes du groupe de luxe en septembre 2025, un ensemble comprenant également Saint Laurent, Balenciaga et Bottega Veneta.</p><figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/33c02296-044c-11f2-9e66-595a5dbdf734/w:980/01e940437a843ed892fe31fcad822096fd19db82.jpg\" alt=\"Un magasin Gucci à l'aéroport de Shanghai, le 20 mai 2026\" /></figure><p>Interrogée par les médias ce mercredi, la direction n'a pas immédiatement répondu. Toutefois, un représentant du groupe a précisé que « pris isolément, ces termes ne traduisent ni la réalité ni l’esprit des échanges ce jour-là ».</p><p>Deux autres brèves vidéos capturées durant la même assemblée interne chez Gucci avaient déjà été partagées sur les réseaux sociaux ces derniers jours.</p><p>Dans la première, Luca de Meo évoquait l'état d'esprit d'employés italiens qualifiés de « déprimés » chez Gucci, en se fondant sur un sondage interne.</p><p>« Expliquez-moi comment, avec une équipe de collaborateurs déprimés aux commandes, nous pouvons persuader les clients que Gucci est une marque séduisante ? », déclarait alors le dirigeant.</p><p>Dans une seconde vidéo, la PDG de Gucci, Francesca Bellettini, citait le cas d’un sac de la marque dont le prix avait grimpé alors que la qualité du cuir avait décliné. « Nous avons floué les acheteurs », expliquait Francesca Bellettini.</p><p>La dirigeante de Gucci a tenu à réagir dans la presse italienne mercredi matin, affirmant qu'il s'agissait d'extraits découpés d’une rencontre d'une heure et demi, organisée dans le cadre « d'une discussion interne destinée à inciter chacun à viser une amélioration continue ».</p><p>« Je reconnais néanmoins avoir employé une expression maladroite qui ne rend pas justice à notre clientèle, ni au travail accompli par les artisans de Gucci, ni à la valeur de nos créations, et je le regrette profondément », a conclu Francesca Bellettini.</p>",
-      "featured_image": "https://s.france24.com/media/display/34174724-044c-11f2-99e4-dda51d11c6f2/w:1280/p:16x9/a1dda03602b257b49a41ae693eb02bb3315bad33.jpg",
-      "inline_images": [
-        "https://s.france24.com/media/display/33c02296-044c-11f2-9e66-595a5dbdf734/w:980/01e940437a843ed892fe31fcad822096fd19db82.jpg"
-      ],
-      "seo_title": "Kering : la famille Pinault soutient le DG Luca de Meo",
-      "seo_description": "La famille Pinault réaffirme sa confiance envers le DG de Kering, Luca de Meo, malgré la diffusion de propos controversés sur les clients du groupe.",
-      "scraped_at": "2026-12-30T13:04:42.875417+00:00"
-    },
-    {
-      "hash": "c254e5789f8db92d",
-      "lang": "ar",
-      "category": "tunisia",
-      "title": "تخفيض العقوبات السجنية بحق عناصر خلية نسائية إرهابية بالكرم",
-      "content_html": "<p>أصدرت الدائرة الجنائية المتخصصة في قضايا الإرهاب لدى محكمة الاستئناف بتونس قراراً يقضي بتثبيت إدانة ثماني نساء ينتمين إلى خلية إرهابية تم ضبطهن في منطقة الكرم الغربي، مع تعديل الأحكام الصادرة بحقهن. وقد تقرر خفض العقوبة السجنية لزعيمة الخلية إلى 27 عاماً بعد أن كانت محكومة ابتدائياً بـ 30 عاماً، بينما حُكم على بقية المتهمات بالسجن لمدة 18 عاماً لكل واحدة منهن.</p> <p>تجدر الإشارة إلى أن المحكمة الابتدائية بتونس كانت قد أصدرت في وقت سابق أحكاماً تراوحت بين 30 سنة لرئيسة الخلية و22 سنة لبقية أعضاء المجموعة. وتفيد وثائق القضية بأن المتهمات أسسن تنظيماً تكفيرياً في ضاحية الكرم الغربي بهدف تنفيذ مخططات إرهابية تستهدف منشآت الدولة.</p> <p>وكانت الأجهزة الأمنية التابعة لمنطقة الأمن الوطني بقرطاج قد نجحت في 22 يونيو 2022 في توقيف النساء الثماني المشتبه في انتمائهن لتنظيم إرهابي، وذلك عقب تلقي بلاغات حول نشوب نزاع في أحد أحياء الكرم الغربي تطور إلى تبادل لاستخدام مواد حارقة.</p> <p>وعقب التنسيق مع النيابة العمومية، داهمت الفرق الأمنية منزلاً مشبوهاً حيث تم ضبط امرأتين في البداية، وبمواصلة عمليات التفتيش الدقيق، عثرت القوات على غرفة سرية كانت تختبئ بداخلها 6 نساء أخريات كنّ ملاحقات بموجب مناشير تفتيش بتهمة الانضمام إلى تنظيم إرهابي.</p> <p>وبعد مراجعة النيابة العمومية مجدداً، تقرر إحالة ملف القضية إلى الوحدة الوطنية للبحث في جرائم الإرهاب والجرائم المنظمة الماسة بسلامة التراب الوطني التابعة للإدارة العامة للمصالح المختصة، لاستكمال التحقيقات مع الموقوفات، حيث كشفت التحريات عن تورطهن في التخطيط لعمليات إرهابية تستهدف أمن البلاد.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798631666.webp",
-      "inline_images": [],
-      "seo_title": "تخفيض العقوبات السجنية بحق عناصر خلية نسائية إرهابية بالكرم",
-      "seo_description": "محكمة الاستئناف بتونس تصدر أحكاماً بالسجن في حق 8 نساء ضمن خلية إرهابية بالكرم الغربي، مع تخفيض العقوبات الصادرة ابتدائياً بحقهن.",
-      "scraped_at": "2026-12-30T12:03:23.333236+00:00"
-    },
-    {
-      "hash": "a10b9700f1dfa583",
-      "lang": "ar",
-      "category": "tunisia",
-      "title": "وزارة الدفاع توضح الوضعية العقارية لمطار قابس القديم وتؤكد تسليمه سنة 2009",
-      "content_html": "<p>في إجابتها عن سؤال كتابي تقدم به النائب في البرلمان عن ولاية قابس، عصام البحري الجابري، بيّنت وزارة الدفاع الوطني الجوانب القانونية والعقارية المتعلقة بأرض المطار العسكري القديم بالجهة، مؤكدةً أن العقار خرج عن تصرفها منذ ما يفوق 17 عاماً.</p>\n<p>وأفادت الوزارة أن المساحة الجملية للمطار القديم تناهز 44 هكتاراً موزعة على ثلاث قطع أرضية، لافتةً إلى أن المساحة الأهم منها، والتي تتجاوز 42 هكتاراً، كانت مصنفة ضمن الملك العام العسكري، قبل إخراجها بموجب أمر صدر في شهر ماي 2009 بغرض تنفيذ مشاريع جهوية، ليتم إدماجها ضمن الملك الخاص للدولة استجابةً لطلب بلدية المكان، وذلك عقب تحويل النشاط الجوي إلى القاعدة الجوية بمطماطة الجديدة.</p>\n<p>وبخصوص القطعة الأرضية الثالثة، التي تقارب مساحتها الهكتارين، أوضحت الوزارة أنها مسجلة باسم خواص، وتتم في الوقت الراهن تسوية وضعيتها إثر الحسم القضائي في النزاع المتعلق بها.</p>\n<p>وشددت وزارة الدفاع على أنها أحالت كامل العقار بصفة رسمية إلى ولاية قابس استناداً إلى محضر تسليم محرّر بتاريخ 3 نوفمبر 2009، وذلك بحضور ممثلين عن وزارة أملاك الدولة والشؤون العقارية إلى جانب السلط الجهوية والمحلية. وتبعاً لهذا الإجراء، أكدت الوزارة انتفاء صفتها القانونية للتصرف في هذه الأرض أو توفير الحماية لها، مشيرةً إلى أن مسؤولية تأمين العقار والتصدي لأي اعتداءات قد تطاله تقع على عاتق السلط المركزية والجهوية والمحلية المنتفعة به.</p>\n<figure class=\"wp-block-image size-large\"><img src=\"https://content.mosaiquefm.net/uploads/ckFiles/1798630694.jpg\" alt=\"الدفاع تكشف الوضعية العقارية لمطار قابس القديم وتؤكد تسليمه منذ 2009\" /></figure>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798631174.webp",
-      "inline_images": [
-        "https://content.mosaiquefm.net/uploads/ckFiles/1798630694.jpg"
-      ],
-      "seo_title": "الوضعية العقارية لمطار قابس القديم: الدفاع توضح التفاصيل",
-      "seo_description": "وزارة الدفاع الوطني تكشف الوضع القانوني والعقاري لأرض مطار قابس القديم، وتؤكد تسليمه للسلطات الجهوية منذ نوفمبر 2009 وانتفاء صفتها في حمايته.",
-      "scraped_at": "2026-12-30T12:04:10.131757+00:00"
-    },
-    {
-      "hash": "a709e5edfc9e2596",
-      "lang": "ar",
-      "category": "world",
-      "title": "الإكوادور تقرر فرض حظر تجول ليلي للتصدي للعصابات الإجرامية",
-      "content_html": "<p>كشف وزير الداخلية في الإكوادور، جون ريمبرغ، عن إقرار حظر تجول ليلي يشمل عدداً من مناطق البلاد، وذلك ضمن الجهود الأمنية المكثفة التي تقودها الحكومة للتصدي لشبكات الجريمة المنظمة وتجار المخدرات.</p><p>وفي تدوينة نشرها عبر منصة \"إكس\"، أوضح ريمبرغ أن الإكوادور \"تبدأ عام 2027 بقرارات حازمة وإجراءات ملموسة ضد المنظمات الإجرامية التي تهدد البلاد\"، لافتاً إلى أن تطبيق حظر التجول سيمتد من 4 إلى 10 جانفي القادم في ست مقاطعات ساحلية، وهي: غواياس، وإل أورو، ومانابي، وإسميرالداس، ولوس ريوس، وسانتا إيلينا.</p><p>وتابع المسؤول الإكوادوري أن سريان القرار سيكون يومياً بدءاً من منتصف الليل وحتى الساعة الخامسة صباحاً بالتوقيت المحلي، مشدداً على أن السلطات \"ستكثّف عملياتها ضد التنظيمات الإجرامية\"، ومؤكداً على الحاجة الماسة \"لتهيئة الظروف اللازمة لتمكين القوات الأمنية من التحرك بحزم وقوة\". وتأتي هذه التدابير بالتزامن مع تصاعد ملحوظ في أعمال العنف، حيث أحصت الإكوادور ما يزيد عن 7500 جريمة قتل بين شهري جانفي ونوفمبر من العام الجاري حسب إحصائيات رسمية، عقب تسجيل العام الماضي لأعلى حصيلة ضحايا في تاريخ البلاد بتخطيه عتبة 9100 قتيل.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798627179.webp",
-      "inline_images": [],
-      "seo_title": "الإكوادور تفرض حظر تجول ليلي في 6 مقاطعات لمواجهة العصابات",
-      "seo_description": "أعلنت الإكوادور فرض حظر تجول ليلي من 4 إلى 10 جانفي في ست مقاطعات ساحلية لمكافحة الجريمة المنظمة وتجار المخدرات وسط تصاعد معدلات العنف.",
-      "scraped_at": "2026-12-30T12:05:13.391265+00:00"
     }
   ]
 }
