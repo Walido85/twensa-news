@@ -1,6 +1,57 @@
 {
-  "updated_at": "2027-01-02T02:01:34.501055+00:00",
+  "updated_at": "2027-01-02T07:04:39.347223+00:00",
   "items": [
+    {
+      "hash": "430088de388738ee",
+      "lang": "ar",
+      "category": "tunisia",
+      "title": "تقارير إعلامية أمريكية: واشنطن تستخدم 'أم القنابل' ضد إيران للمرة الأولى",
+      "content_html": "<h2>إيران تعلن تعرض منشأة فوردو النووية لضربة جوية أمريكية إسرائيلية</h2>\n[[IMG_1]]\n<h2>الحرس الثوري الإيراني يؤكد استهداف مواقع ومصالح في تل أبيب والكويت والسعودية وقطر والإمارات</h2>\n[[IMG_2]]\n<h2>أنباء عن اغتيال نائب أمين المجلس الأعلى للشؤون الدولية حسب وكالة إيرانية</h2>\n[[IMG_3]]\n<h2>تصعيد عسكري واسع بين أمريكا وإسرائيل وإيران وطهران تتوعد برد قاسي</h2>\n[[IMG_4]]\n<h2>مقتل المفاوض النووي الإيراني السابق سعيد جليلي وعدد من أفراد عائلته في عمليات اغتيال</h2>",
+      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798872779.webp",
+      "inline_images": [],
+      "seo_title": "تقارير أمريكية: واشنطن تلقي 'أم القنابل' على إيران",
+      "seo_description": "تطورات عسكرة خطيرة واستخدام أمريكي لـأم القنابل ضد إيران وسط هجمات متبادلة واغتيالات بارزة طالت شخصيات إيرانية.",
+      "scraped_at": "2027-01-02T07:02:35.864375+00:00"
+    },
+    {
+      "hash": "7434b6248a656e6c",
+      "lang": "ar",
+      "category": "world",
+      "title": "استهداف منشأة فوردو النووية بهجوم أمريكي إسرائيلي متبوع بتطورات عسكرية خطيرة",
+      "content_html": "<h2>تقارير إعلامية أمريكية: واشنطن تستخدم قنبلة 'أم القنابل' ضد إيران لأول مرة</h2>\n<p>أفادت تقارير إعلامية صادرة من الولايات المتحدة بأن السلطات الأمريكية قامت بإلقاء القنبلة الهائلة المعروفة بـ'أم القنابل' داخل الأراضي الإيرانية للمرة الأولى في تاريخ المواجهات.</p>\n<h2>الحرس الثوري الإيراني يعلن استهداف مواقع حساسة في تل أبيب ودول خليجية</h2>\n<p>في المقابل، أعلن الحرس الثوري الإيراني عن تنفيذه عمليات هجومية طالت عدة أهداف حيوية واستراتيجية في كل من تل أبيب، إلى جانب الكويت، السعودية، قطروالإمارات.</p>\n<h2>أنباء عن اغتيال نائب أمين المجلس الأعلى للشؤون الدولية في إيران</h2>\n<p>ذكرت وكالة أنباء إيرانية رسمية نبأ اغتيال نائب أمين المجلس الأعلى للشؤون الدولية، في ظل التصعيد الأمني المتسارع الذي تشهده البلاد.</p>\n<h2>هجمات أمريكية إسرائيلية واسعة النطاق وطهران تتعهد بإخضاع خصومها</h2>\n<p>تعرضت إيران لسلسلة من الغارات العسكرية الواسعة التي شنتها طائرات أمريكية وإسرائيلية، فيما ردت القيادة الإيرانية بتوعد حاسم بـ'تركيع' كافة الأعداء والرد بقوة.</p>\n<h2>مقتل المفاوض النووي الإيراني السابق سعيد جليلي وعدد من أفراد أسرته بعملية اغتيال</h2>\n<p>وفي سياق متصل، تم تأكيد اغتيال المفاوض النووي الإيراني السابق سعيد جليلي برفقة أفراد عائلته جراء الهجمات الأخيرة التي هزت الداخل الإيراني.</p>",
+      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798872346.webp",
+      "inline_images": [],
+      "seo_title": "هجوم أمريكي إسرائيلي يستهدف منشأة فوردو النووية بإيران",
+      "seo_description": "تطورات عسكرية خطيرة بإيران تشمل هجمات على منشأة فوردو النووية واستخدام أم القنابل واستهداف مواقع إقليمية واغتيالات بارزة.",
+      "scraped_at": "2027-01-02T07:03:09.371527+00:00"
+    },
+    {
+      "hash": "3280434be7308813",
+      "lang": "ar",
+      "category": "world",
+      "title": "الحرس الثوري: استهداف مواقع في تل أبيب والكويت والسعودية وقطر والإمارات",
+      "content_html": "<h2>تقارير أمريكية: الولايات المتحدة تلقي 'أم القنابل' على إيران للمرة الأولى</h2><h2>إيران تؤكد تعرض منشأة فوردو النووية لهجوم أمريكي إسرائيلي</h2><h2>مصادر إيرانية: اغتيال نائب أمين المجلس الأعلى للشؤون الدولية</h2><h2>ضربات أمريكية إسرائيلية واسعة تطال إيران.. وطهران تتوعد بـ'تركيع' خصومها</h2><h2>اغتيال سعيد جليلي المفاوض النووي الإيراني السابق برفقة أفراد عائلته</h2>",
+      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798871888.webp",
+      "inline_images": [],
+      "seo_title": "الحرس الثوري: استهداف مواقع في تل أبيب ودول خليجية",
+      "seo_description": "الحرس الثوري: مهاجمة أهداف في تل أبيب والكويت والسعودية وقطر والإمارات وسط تطورات متسارعة وهجمات أمريكية إسرائيلية تطال إيران ومنشأة فوردو.",
+      "scraped_at": "2027-01-02T07:03:32.103803+00:00"
+    },
+    {
+      "hash": "52d3ed17fdcf2652",
+      "lang": "fr",
+      "category": "world",
+      "title": "Biathlon : le grand retour espéré pour Quentin Fillon Maillet",
+      "content_html": "<p>La concurrence est rude au sein de la sélection française, incontournable puissance du biathlon ces deux dernières années après ses razzias signées lors des Mondiaux 2025 et des Jeux de Milan Cortina, qui s'étaient soldés par un total de 13 médailles, dont 6 titres.</p><p>Fabien Claude, occupant la 21e place du classement général et sacré champion olympique du relais masculin l'hiver dernier en février, en a fait l'amère expérience au Grand-Bornand. Il a en effet rétrogradé hors du groupe A à la suite de prestations insuffisantes et pour n'avoir pas su honorer les attentes placées en lui en Haute-Savoie.</p><p>Quid de Quentin Fillon Maillet, relégué au 25e rang mondial avec des performances en dents de scie ? \"Quentin a un statut totalement différent de par son palmarès\", a tenu à rappeler le responsable du biathlon tricolore Stéphane Bouthiaux lors d'une intervention publique.</p><p>Fort de ses neuf breloques olympiques, dont cinq titres suprêmes, QFM demeure l'athlète français le plus décoré de l'histoire des Jeux, été et hiver confondus. Il s'est également adjugé le gros globe de cristal en 2022 et a systématiquement monté sur un podium mondial chaque année depuis 2015, hors saisons olympiques.</p><p>\"Il traverse clairement une zone de turbulences, mais nous avons choisi de lui laisser du temps. Si Quentin persiste dans cette spirale de contre-performances observée depuis l'entame de l'exercice, il faudra bien entendu trancher un jour\", a poursuivi Stéphane Bouthiaux.</p><p>Exception faite d'une 8e position décrochée sur la poursuite à Hochfilzen, le bilan comptable du champion est bien en deçà de ses standards habituels. En témoigne sa 83e place inaugurale sur l'individuel de 20 kilomètres à Kontiolahti, la faute récurrente à des largesses sur le pas de tir avec seulement 79 % de réussite en position couchée et 82 % debout.</p><p>\"Je dois entièrement reconstruire mon tir. J'avais conscience que ce chantier s'étalerait sur plusieurs saisons et je m'attendais à de pareils ratés. Je regrettais simplement que cela se manifeste au Grand-Bornand\", a-t-il confié après sa poursuite manquée, qui l'a écarté de la mass start pour la première fois depuis 2015.</p><p>\"Il m'arrive de me compliquer excessivement la tâche alors que la problématique initiale reste assez simple\", a complété QFM, qui peut capitaliser sur son vécu post-2022, période durant laquelle il lui avait fallu plusieurs hivers pour digérer son triomphe olympique et sa victoire en Coupe du monde.</p><figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/933dff16-0674-11f2-8234-dda51d11c6f2/w:980/c67405fd8c9510fe928c2ad5e46a08f1df91f11b.jpg\" alt=\"Le biathlète français Quentin Fillon Maillet pose avec les neuf médailles décrochées dans des courses individuelles ou en relais lors des Jeux de Pékin 2022 et Milan Cortina 2026 lors d'une séance photo le 26 mars 2026 à Paris\" /></figure><p>\"J'ai tâché de ne pas répéter les mêmes erreurs après Milan 2026. Malgré cette précieuse expérience, redresser la barre demeure complexe en raison de l'enchaînement inhérent à la dynamique olympique et à mes succès passés\", a-t-il insisté.</p><p>Celui qui ambitionne de disputer les Jeux de 2030 dans les Alpes françaises, échéance où il comptera 37 ans, a par ailleurs traversé un bouleversement majeur cet été dans sa sphère intime avec l'arrivée de son premier enfant, Léana, née au début du mois d'août.</p><p>Cette nouvelle condition de père lui procure un recul salutaire face aux revers sportifs : \"Je vois grandir ma petite fille qui m'offre des sourires, et j'ai connu bien plus de réussite que je n'en rêvais gamin. Je aborde donc les courses presque comme du bonus.\"</p><p>\"D'un autre côté, pouponner peut s'avérer contre-productif pour un athlète de haut niveau, car la quête de performance exige une discipline monastique. Néanmoins, les vibrations intenses provoquées par la paternité constituent une source puissante de motivation quotidienne\", a-t-il assuré.</p><p>Par conséquent, la dernière phase de sa préparation estivale, de août à novembre, s'est révélée écourtée et marquée par un sommeil fragmenté, nuisant à la récupération indispensable à tout champion d'élite.</p><figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/92998fbc-0674-11f2-943b-dda51d11c6f2/w:980/a397b68570aa82777dc051a540e103a225517190.jpg\" alt=\"Le Français Quentin Fillon Maillet participe à l'épreuve du relais 4×7,5 km masculin de la Coupe du monde de biathlon, à Hochfilzen (Autriche), le 6 décembre 2026\" /></figure><p>\"J'avais des doutes quant à sa capacité à signer une entame d'exercice canonique. En revanche, je garde la conviction intime qu'à partir de janvier, Quentin retrouvera son rang parmi les valeurs sûres de la Coupe du monde\", a prophétisé l'entraîneur des Bleus Simon Fourcade.</p><p>Il aura l'occasion de prouver dès dimanche lors du sprint de 10 kilomètres programmé à Pokljuka, en Slovénie.</p>",
+      "featured_image": "https://s.france24.com/media/display/93964194-0674-11f2-8b25-dda51d11c6f2/w:1280/p:16x9/d35ce83c15bf038e549cce391ae33102ab969543.jpg",
+      "inline_images": [
+        "https://s.france24.com/media/display/933dff16-0674-11f2-8234-dda51d11c6f2/w:980/c67405fd8c9510fe928c2ad5e46a08f1df91f11b.jpg",
+        "https://s.france24.com/media/display/92998fbc-0674-11f2-943b-dda51d11c6f2/w:980/a397b68570aa82777dc051a540e103a225517190.jpg"
+      ],
+      "seo_title": "Biathlon : Quentin Fillon Maillet en quête de rebond",
+      "seo_description": "Découvrez l'actualité du biathlète français Quentin Fillon Maillet, ses difficultés actuelles, sa nouvelle vie de père et son ambition de rebondir.",
+      "scraped_at": "2027-01-02T07:04:36.107073+00:00"
+    },
     {
       "hash": "359a352330a1f219",
       "lang": "fr",
@@ -724,62 +775,6 @@
       "seo_title": "Crans-Montana : un an après l'incendie, un hommage poignant",
       "seo_description": "Un an après l'incendie du bar Le Constellation à Crans-Montana, une cérémonie officielle a réuni des centaines de proches pour honorer les victimes.",
       "scraped_at": "2027-01-01T11:08:36.838483+00:00"
-    },
-    {
-      "hash": "dee49c1069751a64",
-      "lang": "fr",
-      "category": "world",
-      "title": "Inondations, pluies intenses et glissements de terrain : le chaos météorologique frappe la Californie",
-      "content_html": "<p>Plusieurs célébrations, parmi lesquelles figure la renommée parade des roses traditionnellement tenue chaque 1er janvier aux abords de Los Angeles, ont dû être déprogrammées ou différées face à la violence des intempéries.</p><p>Dans le comté de San Luis Obispo, situé au nord de Los Angeles, une portion d'un ponton historique a cédé sous les flots pour s'effondrer dans l'océan.</p><p>De multiples alertes aux crues subites ainsi que des directives d'évacuation ont été instaurées dans les zones centrales et méridionales de l'État, tandis que d'abondantes chutes de neige recouvrent le massif de la Sierra Nevada, où jusqu'à 1,80 mètre de poudreuse supplémentaire reste attendu.</p><blockquote>\"Cet épisode pourrait être le plus intense de l'année dans cette région\"</blockquote><p>ont averti les services de la météo nationale américaine (NWS).</p><blockquote>\"Les conséquences les plus importantes devraient se faire sentir entre le réveillon du Nouvel An et le jour de l'An, période durant laquelle les cumuls et les intensités de précipitations devraient être les plus élevés\"</blockquote><p>a souligné l'agence météorologique dans sa plus récente mise à jour.</p><figure class=\"wp-block-image size-large\"><img src=\"https://s.france24.com/media/display/356bec4e-05c1-11f2-8bab-59ec80bf33d0/w:980/6932653ee19ad61dd6dc658b92f34a6fbb2aeeb4.jpg\" alt=\"Los Angeles sous la pluie, vue depuis le parc d'État Baldwin Hills Scenic Overlook à Culver City, en Californie, le 30 décembre 2026\" /></figure><p>Lors d'un point d'étape, la responsable municipale de Los Angeles Nithya Raman a précisé que des hélicoptères de sauvetage, des équipes de sapeurs-pompiers et des équipements d'urgence ont été déployés de manière préventive dans les secteurs hautement vulnérables aux coulées de boue, tout particulièrement là où les sols ont été fragilisés par de récents incendies.</p><p>Si la Californie enregistre couramment le gros de ses pluies durant la période hivernale, de très nombreuses communes de l'État ont d'ores et déjà cumulé depuis lundi des volumes d'eau supérieurs aux moyennes habituelles d'un mois de décembre entier.</p><p>Ce tableau météorologique extrême vient clore une année 2026 marquée par des températures anormalement élevées et une humidité inhabituelle sur l'ensemble du territoire américain.</p><p>Ces perturbations surviennent également au moment où le phénomène El Niño, particulièrement vigoureux cette saison, atteint son paroxysme.</p><p>Cette anomalie climatique naturelle favorise l'émergence d'événements météorologiques d'une rare intensité à l'échelle planétaire.</p><p>Les répercussions engendrées par El Niño se trouvent d'ailleurs largement amplifiées par le dérèglement climatique, comme l'explique Frances Moore, chercheuse rattachée à l'Université de Californie à Davis.</p><blockquote>\"Le changement climatique va continuer à nous réserver des surprises à mesure que nous poussons le système climatique au-delà de ses limites historiques\"</blockquote><p>analyse la spécialiste, avant d'ajouter :</p><blockquote>\"En ce sens, ces précipitations extrêmes en Californie sont assurément un indicateur (…) d’un climat qui a changé.\"</blockquote>",
-      "featured_image": "https://s.france24.com/media/display/35bf1a54-05c1-11f2-b7d5-59ec80bf33d0/w:1280/p:16x9/e0a61ffbef54c9433e5a5577be58882b30780479.jpg",
-      "inline_images": [
-        "https://s.france24.com/media/display/356bec4e-05c1-11f2-8bab-59ec80bf33d0/w:980/6932653ee19ad61dd6dc658b92f34a6fbb2aeeb4.jpg"
-      ],
-      "seo_title": "Californie : pluies et glissements de terrain créent le chaos",
-      "seo_description": "Des intempéries extrêmes frappent la Californie : inondations, évacuations et fortes chutes de neige perturbent la région sous l'effet d'El Niño.",
-      "scraped_at": "2027-01-01T10:09:27.681993+00:00"
-    },
-    {
-      "hash": "c9f0c926e8b92d33",
-      "lang": "fr",
-      "category": "economy",
-      "title": "Voitures chinoises interdites aux États-Unis : Pékin promet des mesures de rétorsion",
-      "content_html": "<p>Pékin a averti ce vendredi 1er janvier qu'elle préparait \"une riposte\" à l'encontre des États-Unis, en réaction à la décision prise par Washington de prohiber la commercialisation des véhicules chinois pour une durée minimale de 15 ans.</p><p>Plus tôt dans la semaine, Donald Trump a promulgué une législation bannissant l'accès du marché automobile américain aux constructeurs chinois au moins jusqu'en 2042.</p><p>Cette mesure survient plus d'une année après l'instauration d'un cessez-le-feu fragile dans le conflit commercial opposant Pékin à Washington, alors que les présidents Xi Jinping et Donald Trump se sont pourtant réunis à quatre reprises durant l'année 2026.</p><p>\"Nous prendrons des mesures de riposte résolues pour défendre fermement la souveraineté nationale, la sécurité et les intérêts du pays en matière de développement\", a affirmé un porte-parole du ministère chinois du Commerce.</p><p>L'institution ministérielle a précisé que la teneur de ces dispositions serait communiquée \"en temps voulu\", sans fournir davantage de précisions pour l'instant.</p><p>\"L'action des États-Unis est un exemple par excellence d'unilatéralisme et de protectionnisme, qui enfreint gravement les principes fondamentaux de l'Organisation mondiale du commerce\", a déploré le ministère.</p><p>Cette initiative est \"de nature extrêmement infâme\", a fustigé cette même source.</p><h2>Des restrictions imposées au nom de la sécurité nationale</h2><p>Dès jeudi, Mao Ning, porte-parole de la diplomatie chinoise, avait souligné que Pékin \"défendrait fermement ses droits légitimes et légaux\".</p><p>Le nouveau texte américain consacré à la sécurité des véhicules connectés proscrit l'importation, l'assemblage et la distribution de voitures liées à des intérêts chinois, tout comme le recours à des technologies automobiles originaires de ce pays, et ce durant une période minimale de quinze ans.</p><p>Bien que des taxes douanières quasi prohibitives bloquent déjà l'écoulement sur le sol américain des modèles fabriqués en Chine, les promoteurs de ce texte soutenaient qu'une percée commerciale mettrait en péril l'industrie locale, face à des modèles plus compétitifs financièrement et dotés d'un attrait grandissant.</p><p>De son côté, l'Association chinoise des constructeurs automobiles (CAAM) a fait part vendredi, par voie de communiqué, de son \"soutien sans faille\" au gouvernement pour enclencher les \"mesures nécessaires pour préserver les droits et intérêts légitimes de l'industrie automobile chinoise\".</p><p>La CAAM a également qualifié cette interdiction de \"discriminatoire\", prévenant qu'elle \"finira par entraîner une perte de compétitivité encore plus importante pour l'industrie américaine en raison de son isolement\".</p><p>Votée le 17 décembre par le Congrès avec un très large consensus bipartisan, cette loi représente le volet le plus récent de la stratégie de Washington pour endiguer les technologies et marchandises chinoises sous couvert de sécurité nationale, dans la foulée des controverses autour du géant Nvidia et du détournement de puces électroniques vers la Chine.</p>",
-      "featured_image": "https://s.france24.com/media/display/604468f8-05a6-11f2-a3f5-595a5dbdf734/w:1280/p:16x9/0403b2f15df3c8ec0ff42b6626e8174b78339148.jpg",
-      "inline_images": [],
-      "seo_title": "Voitures chinoises aux USA : Pékin prépare sa riposte",
-      "seo_description": "Après l'interdiction des voitures chinoises aux États-Unis jusqu'en 2042, Pékin fustige le protectionnisme de Washington et promet de lourdes représailles.",
-      "scraped_at": "2027-01-01T10:11:37.685211+00:00"
-    },
-    {
-      "hash": "b17ed6a954f24ed2",
-      "lang": "ar",
-      "category": "tunisia",
-      "title": "حشود مليونية في إسطنبول ترفع شعار 'لن نصمت' تضامناً مع غزة",
-      "content_html": "<p>شهدت مدينة إسطنبول تجمّع مئات الآلاف من الأشخاص يوم الجمعة، بالتزامن مع مستهل عام 2027، وذلك إعلاناً للتضامن مع أبناء الشعب الفلسطيني ومطالبةً بوضع حد للعمليات العسكرية الدموية والعدوان المستمر في قطاع غزة.</p>\n<p>ووصل حجم المشاركة الجماهيرية إلى حوالي 670 ألف مواطن، وفقاً للتقديرات التي أُعلنت خلال التظاهرة التي احتضنها جسر غلاطة الواقع في قلب المدينة. وقد أُشرف على تنظيم هذه التظاهرة الضخمة وقف الشباب التركي بالتعاون مع تحالف الإنسانية ومنصة الإرادة الوطنية، تحت شعار بارز هو \"إذا صمت الجميع فلن نصمت.. نحن في غلاطة من أجل فلسطين\".</p>\n<p>وقد بدأ المحتجون تجمعاتهم أمام عدة مساجد رئيسية في المدينة، قبل أن ينتظموا في مسيرة حاشدة متوجهة نحو جسر غلاطة وسط هتافات التكبير والشعارات الداعمة.</p>\n<figure class=\"wp-block-image size-large\"><img src=\"https://content.mosaiquefm.net/uploads/ckFiles/1798796057.webp\" alt=\"'إذا صمت الجميع فلن نصمت'.. مئات الآلاف يحتشدون في إسطنبول دعما لغزة\" /></figure>\n<p>وشهد الحدث حضوراً رسمياً وشعبياً واسعاً تمثل في مشاركة وزراء وشخصيات عامة وقيادات من منظمات المجتمع المدني، إضافة إلى العائلات والأطفال، وتخللت الفعالية كلمات خطابية شددت على التضامن المطلق مع القضية الفلسطينية.</p>\n<p>وتتزامن هذه الفعاليات مع استمرار القصف العنيف الذي تشنه قوات الاحتلال على القطاع المحاصر، حيث سقط نحو 15 شهيداً بينهم أطفال ونساء جراء الغارات منذ ساعات الصباح الأولى من يوم الجمعة.</p>\n<p>يُذكر أن هذه المسيرة التضامنية تُنظم للعام الرابع على التوالي، بعد أن شهدت نسخة العام الماضي حضوراً تجاوز نصف مليون مشارك وأكثر من 400 هيئة ومنظمة مجتمعية.</p>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798795989.webp",
-      "inline_images": [
-        "https://content.mosaiquefm.net/uploads/ckFiles/1798796057.webp"
-      ],
-      "seo_title": "مئات الآلاف يحتشدون في إسطنبول دعماً لغزة ورفضاً للحرب",
-      "seo_description": "شهدت إسطنبول مسيرة حاشدة شارك فيها مئات الآلاف تضامناً مع غزة في أول أيام عام 2027، وسط مطالبات بوقف العدوان المستمر.",
-      "scraped_at": "2027-01-01T10:01:03.820880+00:00"
-    },
-    {
-      "hash": "da74a70eeac9436e",
-      "lang": "ar",
-      "category": "tunisia",
-      "title": "تطاوين: مبادرة توعوية للسلامة المرورية ومواكبة أمنية ليلة رأس السنة",
-      "content_html": "<p>عرفت ولاية تطاوين، تزامناً مع استقبال السنة الإدارية الجديدة 2027، سلسلة من الأنشطة الميدانية المتكاملة لتأمين الاحتفالات ودعم السلامة المرورية، حيث شملت تفقد الجاهزية الأمنية على الحدود والطرقات إلى جانب أنشطة تحسيسية وتكريمية ساهمت فيها مؤسسات رسمية وأطراف من المجتمع المدني.</p>\n<p>ضمن هذا السياق، قام والي تطاوين أمير القابسي، مساء الخميس 31 ديسمبر 2026، بجولة ميدانية تفقد خلالها المعبر الحدودي البري بذهيبة، إضافة إلى عدد من المراكز الحدودية والمقرات الأمنية ونقاط التفتيش الموزعة على الطرقات والمحاور الكبرى، وذلك للوقوف على مدى استعداد مختلف الوحدات الأمنية وتوفر الموارد البشرية واللوجستية الضرورية لتأمين الأجواء الاحتفالية وصون الأرواح والممتلكات.</p>\n<p>وحثّ والي الجهة على رفع درجة اليقظة والحذر، لا سيما في ظل تزايد حركة التنقل خلال هذه الفترة، مثمّناً في الآن ذاته جهود كافة الأسلاك الأمنية وإخلاص أعوانها في الاضطلاع بواجبهم الوطني، ومشدداً على جاهزية الوحدات لتنفيذ مخططات السلامة المرورية والتدخل السريع عند حالات النجدة والإنقاذ.</p>\n<p>بالتزامن مع ذلك، شهدت معتمدية تطاوين الشمالية تنظيم حملة توعوية حول السلامة المرورية تحت إشراف المعتمدة إشراق الفلاح، واستهدفت كلاً من المفترق الدوراني بوادي الغار والمفترق المحاذي للمستشفى الجهوي، وذلك بمشاركة الوحدات الأمنية والحماية المدنية ومصالح النقل والتجهيز والبلدية، فضلاً عن ممثلين عن المجتمع المدني.</p>\n<p>كما شارك في هذه الحملة نادي سفراء السلامة التابع للمدرسة الابتدائية الطيب المهيري، مسجلاً أول حضور ميداني له عبر تقديم نصائح وإرشادات لمستعملي الطريق بخصوص أهمية الالتزام بقواعد الجولان والابتعاد عن السرعة المفرطة والتصرفات المحفوفة بالمخاطر، وذلك بتأطير من مدير المؤسسة التربوية ميلاد التزغداتني والمعلمة أحلام بن راشد.</p>\n<p>وتضمنت الفعالية أيضاً مبادرة تكريمية شملت الإطارات الطبية وشبه الطبية والإدارية والعملة في المستشفى الجهوي بتطاوين، عرفاناً بعطائهم المستمر في ضمان الخدمات العلاجية والعناية بصحة المواطنين في شتى الظروف والمناسبات.</p>\n<p>وتجسد هذه الأنشطة تكامل المساعي الأمنية والتحسيسية والمجتمعية الهادفة إلى إنجاح تأمين احتفالات رأس السنة الإدارية، وتعزيز ثقافة الوقاية والسلامة على الطرقات، إلى جانب الاعتراف بمساهمة العاملين في القطاع الصحي بوصفهم ركيزة أساسية في خدمة المواطن.</p>\n<figure class=\"wp-block-image size-large\"><img src=\"https://content.mosaiquefm.net/uploads/ckFiles/1798790953.jpg\" alt=\"تطاوين: مبادرة تحسيسية للسلامة المرورية ليلة رأس السنة\" /></figure>\n<figure class=\"wp-block-image size-large\"><img src=\"https://content.mosaiquefm.net/uploads/ckFiles/1798790960.jpg\" alt=\"تطاوين: مبادرة تحسيسية للسلامة المرورية ليلة رأس السنة\" /></figure>\n<figure class=\"wp-block-image size-large\"><img src=\"https://content.mosaiquefm.net/uploads/ckFiles/1798790966.jpg\" alt=\"تطاوين: مبادرة تحسيسية للسلامة المرورية ليلة رأس السنة\" /></figure>",
-      "featured_image": "https://content.mosaiquefm.net/uploads/content/large/1798790927.webp",
-      "inline_images": [
-        "https://content.mosaiquefm.net/uploads/ckFiles/1798790953.jpg",
-        "https://content.mosaiquefm.net/uploads/ckFiles/1798790960.jpg",
-        "https://content.mosaiquefm.net/uploads/ckFiles/1798790966.jpg"
-      ],
-      "seo_title": "تطاوين: مبادرة توعوية للسلامة المرورية ليلة رأس السنة",
-      "seo_description": "شهدت ولاية تطاوين تحركات أمنية ومبادرة توعوية للسلامة المرورية وتكريم الإطارات الصحية بمناسبة ليلة رأس السنة الإدارية 2027.",
-      "scraped_at": "2027-01-01T10:01:32.236354+00:00"
     }
   ]
 }
